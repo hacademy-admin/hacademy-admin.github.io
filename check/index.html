@@ -68,6 +68,13 @@ h1 em{font-style:normal;color:var(--c);background:linear-gradient(transparent 62
 .cls .nt{color:var(--c);font-size:13px}
 .foot{font-size:12.5px;color:var(--mu);line-height:1.6;margin-top:34px;text-align:center}
 .hide{display:none}
+.why{margin-top:12px;border-top:1.5px dashed var(--line);padding-top:10px}
+.why .wl{font-size:14.5px;font-weight:900;color:var(--c)}
+.kinds{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.kd{border-radius:12px;padding:12px;font-size:14px;font-weight:800;background:var(--g2)}
+.kd b{display:block;font-size:30px;font-weight:900;color:var(--g)}
+.kd small{font-weight:700;color:var(--mu)}
+.kd.memo{background:#fff4d6}.kd.memo b{color:#b7791f}.kd.x{background:var(--c2)}.kd.x b{color:var(--c)}.kd.dk{background:#f0ede6}.kd.dk b{color:var(--mu)}
 @media print{body{background:#fff}.top,.btn,.noprint{display:none!important}.qq,.step{break-inside:avoid;box-shadow:none}}
 </style>
 </head>
@@ -106,8 +113,8 @@ function draw(){
  const L=TESTS.filter(t=>t.subj===st.s&&t.grades.includes(st.g));
  $('#s3').classList.remove('hide');
  $('#tlist').innerHTML=L.length?L.map(t=>t.ready?
-  `<button class="ti" data-id="${t.id}"><b>${t.track}</b><strong>${t.title}</strong><span>${t.q.length}문항 · ${t.time}</span></button>`:
-  `<div class="ti off"><b>${t.track} · ${t.soon}</b><strong>${t.title}</strong><span>곧 열려요</span></div>`).join(''):
+  `<button class="ti" data-id="${t.id}"><b>${typeof t.track==='object'?(t.track[st.g]||t.track.d):t.track}</b><strong>${t.title}</strong><span>${t.q.length}문항 · ${t.time}</span></button>`:
+  `<div class="ti off"><b>${typeof t.track==='object'?(t.track[st.g]||t.track.d):t.track} · ${t.soon}</b><strong>${t.title}</strong><span>곧 열려요</span></div>`).join(''):
   '<p class="hint">이 학년에 맞는 진단을 준비하고 있어요.</p>';
  $('#tlist').querySelectorAll('button').forEach(b=>b.onclick=()=>open(b.dataset.id));
 }
@@ -119,25 +126,39 @@ function open(id){
  <h1 style="font-size:27px">${t.title}</h1><p class="lead">${t.desc}<br>${t.q.length}문항 · ${t.time} · 영역: ${t.areas.join(' · ')}</p>`+
  t.q.map((q,i)=>`<div class="qq"><div class="n">${i+1} / ${t.q.length} · ${t.areas[q.a]}</div><div class="t">${q.t}</div><div class="op">`+
   q.o.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}">${'①②③④⑤'[j]} ${o}</label>`).join('')+
-  (t.dunno?`<label class="dk"><input type="radio" name="q${i}" value="-1">아직 안 배웠어요 / 모르겠어요</label>`:'')+`</div></div>`).join('')+
+  (t.dunno?`<label class="dk"><input type="radio" name="q${i}" value="-1">아직 안 배웠어요 / 모르겠어요</label>`:'')+`</div>`+
+  (q.r?`<div class="why" id="w${i}"><div class="wl">왜 그렇게 생각했나요?</div><div class="op">`+q.r.map((o,j)=>`<label><input type="radio" name="r${i}" value="${j}">${'㉠㉡㉢㉣'[j]} ${o}</label>`).join('')+`</div></div>`:'')+`</div>`).join('')+
  `<button class="btn g" id="go" disabled>채점하기</button><p class="hint" id="left" style="text-align:center"></p>`;
  $('#bk').onclick=()=>{location.hash='';home()};
- const upd=()=>{const n=t.q.filter((_,i)=>document.querySelector(`input[name=q${i}]:checked`)).length;
+ const done=i=>{const a=document.querySelector(`input[name=q${i}]:checked`);if(!a)return false;const q=t.q[i];if(!q.r)return true;
+  const w=document.getElementById('w'+i);if(a.value==='-1'){w.classList.add('hide');return true}w.classList.remove('hide');return !!document.querySelector(`input[name=r${i}]:checked`)};
+ const upd=()=>{const n=t.q.filter((_,i)=>done(i)).length;
   $('#pb').style.width=(n/t.q.length*100)+'%';$('#go').disabled=n<t.q.length;$('#left').textContent=n<t.q.length?`${t.q.length-n}문항 남았어요`:''};
  box.querySelectorAll('input').forEach(i=>i.onchange=upd);upd();
  $('#go').onclick=grade;window.scrollTo(0,0);
 }
 function grade(){
- const t=st.t,ans=t.q.map((_,i)=>+document.querySelector(`input[name=q${i}]:checked`).value);
- const ok=t.q.map((q,i)=>ans[i]===q.c),tot=ok.filter(Boolean).length;
- const per=t.areas.map((a,k)=>{const idx=t.q.map((q,i)=>q.a===k?i:-1).filter(i=>i>=0);return{a,n:idx.length,o:idx.filter(i=>ok[i]).length}});
+ const t=st.t;
+ const st2=t.q.map((q,i)=>{const a=+document.querySelector(`input[name=q${i}]:checked`).value;
+  if(a<0)return{k:'dk'};
+  const r=q.r?+document.querySelector(`input[name=r${i}]:checked`).value:null;
+  if(a!==q.c){return{k:'x',m:(q.r&&q.mis&&q.mis[r])||(q.om&&q.om[a])||null,a,r}}
+  if(q.r&&r!==q.rc)return{k:'memo',m:(q.mis&&q.mis[r])||null,a,r};
+  return{k:'ok'}});
+ const two=t.q.some(q=>q.r);
+ const n=k=>st2.filter(x=>x.k===k).length, tot=n('ok');
+ const per=t.areas.map((a,k)=>{const idx=t.q.map((q,i)=>q.a===k?i:-1).filter(i=>i>=0);return{a,n:idx.length,o:idx.filter(i=>st2[i].k==='ok').length,dk:idx.filter(i=>st2[i].k==='dk').length}});
  const r=tot/t.q.length;
- const head=r>=.85?'탄탄해요. 다음 과정으로 넘어갈 준비가 됐어요.':r>=.6?'기본은 잡혀 있어요. 빨간 영역만 채우면 됩니다.':'빈 곳이 보여요. 새 학기 전에 개념을 한 번 정리하면 좋아요.';
+ const head=r>=.85?'원리까지 탄탄해요. 다음 과정으로 넘어갈 준비가 됐어요.':r>=.6?'기본은 잡혀 있어요. 아래 오개념만 바로잡으면 됩니다.':'답만 맞히는 공부가 보여요. 새 학기 전에 원리부터 다시 잡아 주세요.';
+ const mis=st2.map((x,i)=>({...x,i})).filter(x=>(x.k==='x'||x.k==='memo'));
  $('#test').classList.add('hide');const R=$('#result');R.classList.remove('hide');
  R.innerHTML=`<div class="top noprint"><button class="back" id="bk2">← 처음으로</button></div>
- <div class="score"><div class="big">${tot}<small> / ${t.q.length}</small></div><p><b>${t.title}</b><br>${head}</p></div>
- <div class="step"><h2>영역별 결과</h2><div class="ar">`+per.map(p=>{const lo=p.o/p.n<.6;return `<div class="row">${p.a}<span>${p.o} / ${p.n}</span></div><div class="bar"><b class="${lo?'lo':''}" style="width:${p.o/p.n*100}%"></b></div><p class="msg">${lo?'이 영역부터 개념을 다시 잡아 주세요.':'잘하고 있어요.'}</p>`}).join('')+`</div></div>
- <div class="step"><h2>문항별 해설</h2>`+t.q.map((q,i)=>`<div class="ex ${ok[i]?'':'x'}"><b>${i+1}. ${ok[i]?'정답':'다시 보기'}</b> · 정답 ${'①②③④⑤'[q.c]} ${q.o[q.c]}<br>${q.e}</div>`).join('')+`</div>
+ <div class="score"><div class="big">${tot}<small> / ${t.q.length}</small></div><p><b>${t.title}</b><br>${two?'답과 이유를 모두 맞힌 문항 수예요.<br>':''}${head}</p></div>`+
+ (two?`<div class="step"><h2>우리 아이 이해도</h2><div class="kinds">
+  <div class="kd ok"><b>${n('ok')}</b>원리까지 이해</div><div class="kd memo"><b>${n('memo')}</b>답만 맞힘<br><small>외워서 맞힌 것</small></div><div class="kd x"><b>${n('x')}</b>오개념 · 틀림</div><div class="kd dk"><b>${n('dk')}</b>안 배움</div></div></div>`:'')+
+ `<div class="step"><h2>영역별 결과</h2><div class="ar">`+per.map(p=>{const m=p.n-p.dk;const lo=m>0&&p.o/m<.6;return `<div class="row">${p.a}<span>${p.o} / ${p.n}${p.dk?` (안 배움 ${p.dk})`:''}</span></div><div class="bar"><b class="${lo?'lo':''}" style="width:${p.o/p.n*100}%"></b></div><p class="msg">${m===0?'아직 안 배운 영역이에요.':lo?'이 영역은 원리부터 다시 잡아 주세요.':'잘하고 있어요.'}</p>`}).join('')+`</div></div>`+
+ (mis.length?`<div class="step"><h2>바로잡아야 할 생각</h2><p class="hint">아이가 고른 답과 이유에서 보이는 생각이에요.</p>`+mis.map(x=>{const q=t.q[x.i];return `<div class="ex x"><b>${x.i+1}번 · ${x.k==='memo'?'답은 맞았지만 이유가 달라요':'다시 보기'}</b>${x.m?`<br>아이의 생각: “${x.m}”`:''}<br>바른 원리: ${q.e}</div>`}).join('')+`</div>`:'')+
+ `<div class="step"><h2>문항별 정답</h2>`+t.q.map((q,i)=>`<div class="ex ${st2[i].k==='ok'?'':'x'}"><b>${i+1}. ${{ok:'이해',memo:'답만 맞힘',x:'다시 보기',dk:'안 배움'}[st2[i].k]}</b> · 정답 ${'①②③④⑤'[q.c]} ${q.o[q.c]}${q.r?` / 이유 ${'㉠㉡㉢㉣'[q.rc]} ${q.r[q.rc]}`:''}${st2[i].k==='ok'?'':'<br>'+q.e}</div>`).join('')+`</div>
  <div class="step"><h2>이 결과에 맞는 반</h2>`+t.classes.map(c=>`<div class="cls"><strong>${c.name}</strong><p>${c.info}</p>${c.note?`<p class="nt">※ ${c.note}</p>`:''}<a class="btn c" href="${c.link}">시간표 보고 신청하기</a></div>`).join('')+`
  <a class="btn w" href="tel:0537415369">전화로 상담하기 053-741-5369</a></div>
  <button class="btn w noprint" onclick="print()">결과 인쇄 · PDF로 저장</button>`;
