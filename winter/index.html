@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>윈터스쿨 80칸 · 에이치학원</title>
+<meta property="og:title" content="윈터스쿨 80칸">
+<meta property="og:description" content="에이치학원 범어점 윈터스쿨 오전반 시작 준비">
+<style>
+@font-face{font-family:P;src:url(../check/fonts/Pretendard-Medium.woff2);font-weight:500;font-display:swap}
+@font-face{font-family:P;src:url(../check/fonts/Pretendard-Bold.woff2);font-weight:700;font-display:swap}
+@font-face{font-family:P;src:url(../check/fonts/Pretendard-Black.woff2);font-weight:900;font-display:swap}
+:root{color-scheme:light;--navy:#182f67;--sky:#adc6e7;--soft:#eef2f8;--ink:#1a2338;--mu:#55627a;--line:#cfd8e6;--pen:#ffd84a;--red:#c5281c}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{font:500 16px/1.55 P,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:#fff;word-break:keep-all;overflow-wrap:anywhere}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid #4a7fd6;outline-offset:2px}
+.wrap{max-width:620px;margin:0 auto;padding:0 18px}
+.hero{background:var(--navy);color:#fff;padding:26px 0 30px}
+.hero .brand{font-size:14px;color:var(--sky);font-weight:700}
+.hero h1{font-size:40px;line-height:1.16;font-weight:900;letter-spacing:-.03em;margin:22px 0 12px}
+.hero p{color:#dbe6f6}
+.board{display:grid;grid-template-columns:auto repeat(5,1fr) 3px repeat(5,1fr) 3px repeat(5,1fr) 3px repeat(5,1fr);gap:3px;margin-top:24px;align-items:center}
+.board span{font-size:11px;color:var(--sky);padding-right:5px;white-space:nowrap}
+.board i{aspect-ratio:1/1.35;border-radius:2px;background:rgba(255,255,255,.16)}
+.board i.on{background:var(--pen)}
+.main{padding-top:24px;padding-bottom:130px}
+h2{font-size:27px;font-weight:900;letter-spacing:-.02em;line-height:1.3}
+h3{font-size:18px;font-weight:900;margin:30px 0 4px}
+.sub{color:var(--mu);margin-top:6px}
+.go{display:block;width:100%;min-height:58px;border:0;border-radius:12px;background:var(--navy);color:#fff;font-weight:900;font-size:18px;margin-top:14px}
+.go.alt{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.go:disabled{opacity:.5}
+.txt{border:0;background:none;color:var(--navy);font-weight:700;text-decoration:underline;text-underline-offset:3px;min-height:44px}
+.txt.del{color:var(--red)}
+.top{position:sticky;top:0;background:#fff;z-index:5;border-bottom:1px solid var(--line);padding:10px 0}
+.top .wrap{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:700}
+.prog{flex:1;display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+.prog i{height:10px;border-radius:2px;background:var(--soft)}.prog i.on{background:var(--pen)}
+label.f{display:block;margin-top:18px;font-weight:700}
+label.f small,.hint{display:block;font-weight:500;font-size:14px;color:var(--mu)}
+.in{width:100%;min-height:50px;border:1.5px solid var(--line);border-radius:10px;padding:10px 13px;background:#fff;margin-top:6px;font-size:16px;font-weight:500}
+textarea.in{min-height:78px;resize:vertical}
+.in.bad{border-color:var(--red);background:#fff6f5}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ck{display:flex;gap:10px;align-items:flex-start;padding:9px 0;font-weight:500;min-height:44px}
+.ck input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--navy)}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.chips button{border:1.5px solid var(--line);background:#fff;border-radius:8px;min-height:44px;padding:6px 13px;font-weight:700}
+.chips button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.chips.d button{flex:1;padding:6px 0}
+.box{border-left:5px solid var(--sky);padding:2px 0 8px 15px;margin-top:24px}
+.box .hd{display:flex;justify-content:space-between;align-items:center;font-weight:900;font-size:18px}
+.score{display:grid;grid-template-columns:48px 1fr 168px;gap:8px;align-items:center;margin-top:10px;font-weight:700}
+.score .in{margin:0}.seg{display:grid;grid-template-columns:repeat(3,1fr)}
+.seg button{border:1.5px solid var(--line);background:#fff;min-height:50px;font-size:13px;font-weight:700;margin-left:-1.5px}
+.seg button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.tt{position:relative;display:grid;grid-template-columns:26px repeat(7,1fr);margin:14px -8px 0}
+.tt .dh{text-align:center;font-weight:900;font-size:14px;padding-bottom:5px}
+.tt .hr{position:relative;font-size:11px;color:var(--mu)}
+.tt .hr b{position:absolute;right:5px;transform:translateY(-50%);font-weight:500}
+.tt .col{position:relative;border-left:1px solid var(--line);background:repeating-linear-gradient(#fff 0 39px,var(--line) 39px 40px);border:0;border-left:1px solid var(--line);cursor:pointer}
+.bk{position:absolute;border:0;border-radius:4px;padding:3px 2px;font-size:11px;line-height:1.2;font-weight:700;text-align:center;overflow:hidden;word-break:break-all;display:block}
+.k0{background:var(--navy);color:#fff}.k1{background:#f9c9a5}.k2{background:var(--pen)}.k3{background:#dfe5ee}.k4{background:#bfe6d5}.k5{background:#d3daf8}.k6{background:#eadcf3}
+.key{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;margin-top:12px}.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.note{background:var(--soft);border-radius:10px;padding:13px 15px;margin-top:16px;font-size:15px}
+.note.warn{background:#fff3c4}
+.err{color:var(--red);font-weight:700;margin-top:14px}
+.calc{font-weight:900;font-size:18px;margin-top:12px}.calc mark{background:linear-gradient(transparent 55%,var(--pen) 55%);color:inherit}
+.nav{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 0 max(10px,env(safe-area-inset-bottom));z-index:6}
+.nav .wrap{display:grid;grid-template-columns:96px 1fr;gap:10px}.nav .go{margin:0;min-height:54px}
+dialog{border:0;border-radius:16px 16px 0 0;width:100%;max-width:620px;margin:auto auto 0;padding:20px 18px 24px;max-height:92vh;overflow:auto;color:var(--ink)}
+dialog::backdrop{background:rgba(18,28,54,.55)}
+.plan{list-style:none}.plan li{border-bottom:1px solid var(--line);padding:13px 0}.plan b{font-weight:900}
+.hp{position:absolute;left:-9999px}
+@media(max-width:380px){.score{grid-template-columns:40px 1fr 144px}.hero h1{font-size:34px}}
+@media print{.nav,.top{display:none}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<dialog id="dlg" aria-label="시간표 칸"></dialog>
+<script>
+'use strict';
+/* 웹 앱 주소. 비어 있으면 미리보기(전송 안 됨) */
+const API='';
+const DAYS=['월','화','수','목','금','토','일'];
+const GRADES=['초4','초5','초6','중1','중2','중3','고1','고2'];
+const UNDER14=['초4','초5','초6','중1'];
+const SUBJ=['국어','영어','수학','사회','과학'];
+const ASUBJ=['국어','영어','수학','과학','기타'];
+const COURSES=['초4-1','초4-2','초5-1','초5-2','초6-1','초6-2','중1-1','중1-2','중2-1','중2-2','중3-1','중3-2','공통수학1','공통수학2','대수','미적분Ⅰ','확률과 통계','미적분Ⅱ','기하'];
+const KINDS=['윈터','학원','숙제·자습','식사','운동·취미','쉬는 시간','기타'];
+const GSUBJ=['수학','영어','국어','과학','사회','기타'];
+const UNITS=['쪽','문제','강','단원'];
+const WORKDAYS=17; /* 1/5~1/29 수업일 19일 중 이틀은 밀린 날을 위해 비워 둠 */
+const IFS=[['하기싫을때','공부하기 싫어지면',['딱 5분만 더 한다','쉬운 문제 1개부터 푼다','물 마시고 바로 앉는다']],
+ ['모를때','모르는 문제가 나오면',['3분 고민하고 별표 치고 넘어간다','해설을 보고 다시 풀어 본다','교시가 끝나면 선생님께 묻는다']],
+ ['밀렸을때','약속한 양을 못 끝내면',['그날 남은 교시에 먼저 한다','집에서 저녁 먹기 전에 끝낸다','선생님과 양을 다시 정한다']]];
+const PROMISES=['9시 전에 자리에 앉는다','등원하면 휴대폰을 맡긴다','교시를 시작할 때 할 양을 한 줄로 적는다','교시가 끝나면 한 만큼 솔직하게 표시한다'];
+const CONSENT='<b>개인정보 수집·이용 안내</b><br>목적: 윈터스쿨 학습 지도, 숙제 점검, 상담·출결 연락<br>항목: 학생 이름·학교·학년, 학생과 보호자 연락처, 최근 성적, 다니는 학원과 숙제, 주간 일정, 학습 목표<br>보유기간: 2027년 12월 31일까지 (이후 바로 파기)<br>동의하지 않아도 윈터스쿨에 다닐 수 있지만, 맞춤 학습 계획을 세워 드리기 어려워요.';
+const KEY='hw80';
+const blank=()=>({학생:{},성적:{과목:{}},학원:[],학원없음:false,수학:{},시간:[],목표:[{단위:'쪽',교시:1}],만약:{},약속:{},동의:false});
+let D=load(),step=-1,err='',bad=[],mode=location.hash==='#parent'?'parent':'home',C={},busy=false;
+function load(){try{const j=JSON.parse(localStorage.getItem(KEY));if(j&&j.학생)return j}catch(e){}return blank()}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}}
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const get=(o,p)=>p.split('.').reduce((a,k)=>a==null?a:a[k],o);
+const set=(o,p,v)=>{const k=p.split('.'),l=k.pop();k.reduce((a,x)=>a[x]??(a[x]={}),o)[l]=v};
+const root=()=>mode==='parent'?C:D;
+const min=t=>{const m=/^(\d\d):(\d\d)$/.exec(t||'');return m?+m[1]*60+ +m[2]:NaN};
+const endMin=t=>{const m=min(t);return m===0?1440:m};
+const phoneOk=v=>/^01\d-?\d{3,4}-?\d{4}$/.test((v||'').replace(/\s/g,''));
+
+/* ---- 조각 ---- */
+const inp=(p,o={})=>`<input class="in${bad.includes(p)?' bad':''}" data-p="${p}" value="${esc(get(root(),p))}" type="${o.t||'text'}" ${o.m?`inputmode="${o.m}"`:''} maxlength="${o.x||80}" placeholder="${esc(o.h||'')}" aria-label="${esc(o.a||'')}" autocomplete="off">`;
+const fld=(l,p,o={})=>`<label class="f">${l}${o.s?`<small>${o.s}</small>`:''}${inp(p,{...o,a:o.a||l})}</label>`;
+const area=(l,p,h='',s='')=>`<label class="f">${l}${s?`<small>${s}</small>`:''}<textarea class="in${bad.includes(p)?' bad':''}" data-p="${p}" maxlength="300" placeholder="${esc(h)}">${esc(get(root(),p))}</textarea></label>`;
+const sel=(l,p,a,e='고르기')=>`<label class="f">${l}<select class="in${bad.includes(p)?' bad':''}" data-p="${p}" data-r><option value="">${e}</option>${a.map(x=>`<option${get(root(),p)===x?' selected':''}>${x}</option>`).join('')}</select></label>`;
+const ck=(p,l)=>`<label class="ck"><input type="checkbox" data-p="${p}" data-r ${get(root(),p)?'checked':''}><span>${l}</span></label>`;
+const one=(p,a)=>`<div class="chips">${a.map(x=>`<button type="button" data-one="${p}" data-v="${esc(x)}" aria-pressed="${get(root(),p)===x}">${x}</button>`).join('')}</div>`;
+const days=p=>`<div class="chips d" role="group" aria-label="요일">${DAYS.map((d,i)=>`<button type="button" data-day="${p}" data-v="${i}" aria-pressed="${(get(root(),p)||[]).includes(i)}">${d}</button>`).join('')}</div>`;
+const board=n=>`<div class="board" role="img" aria-label="20일 곱하기 4교시, 80칸">${[1,2,3,4].map(r=>`<span>${r}교시</span>`+Array.from({length:20},(_,c)=>`${c&&c%5===0?'<u></u>':''}<i class="${c*4+r<=n?'on':''}"></i>`).join('')).join('')}</div>`;
+
+/* ---- 시간표 ---- */
+function blocks(){
+ const b=[];for(let d=0;d<5;d++)b.push({d,s:540,e:780,k:0,n:'윈터'});
+ D.학원.forEach((a,i)=>(a.시간들||[]).forEach(t=>(t.요일||[]).forEach(d=>{const s=min(t.시작),e=endMin(t.끝);if(e>s)b.push({d,s,e,k:1,n:a.이름||a.과목||'학원',a:i})})));
+ D.시간.forEach((t,i)=>(t.요일||[]).forEach(d=>{const s=min(t.시작),e=endMin(t.끝);if(e>s)b.push({d,s,e,k:Math.max(1,KINDS.indexOf(t.종류)),n:t.이름||t.종류,t:i})}));
+ return b}
+function clashes(b){const r=[];b.forEach((x,i)=>b.forEach((y,j)=>{if(i<j&&x.d===y.d&&x.s<y.e&&y.s<x.e)r.push(`${DAYS[x.d]}요일 ${x.n} / ${y.n}`)}));return [...new Set(r)]}
+function grid(){
+ const T=420,H=40,b=blocks();
+ return `<div class="tt"><div></div>${DAYS.map(d=>`<div class="dh">${d}</div>`).join('')}<div class="hr" style="height:${17*H}px">${Array.from({length:17},(_,i)=>i?`<b style="top:${i*H}px">${i+7}</b>`:'').join('')}</div>${DAYS.map((dn,d)=>{const c=b.filter(x=>x.d===d);return `<div class="col" data-col="${d}" style="height:${17*H}px">${c.map(x=>{const o=c.filter(y=>y.s<x.e&&x.s<y.e),n=o.length,i=o.indexOf(x);const s=Math.max(x.s,T);if(x.e<=T)return'';return `<button type="button" class="bk k${x.k}" ${x.t!=null?`data-t="${x.t}"`:x.a!=null?`data-a="${x.a}"`:'data-w'} aria-label="${dn}요일 ${esc(x.n)}" style="top:${(s-T)/60*H}px;height:${(x.e-s)/60*H-2}px;left:${i/n*100}%;width:calc(${100/n}% - 1px)">${esc(x.n)}</button>`}).join('')}</div>`}).join('')}</div>`}
+let E=null;
+function openSlot(i,d,h){
+ E={i,v:i!=null?JSON.parse(JSON.stringify(D.시간[i])):{종류:'숙제·자습',이름:'',요일:[d],시작:String(h).padStart(2,'0')+':00',끝:String((h+1)%24).padStart(2,'0')+':00'}};drawSlot();if(!$('#dlg').open)$('#dlg').showModal()}
+function drawSlot(m=''){const v=E.v;$('#dlg').innerHTML=`<h2>${E.i!=null?'칸 고치기':'칸 채우기'}</h2><div class="chips">${KINDS.slice(2).map(k=>`<button type="button" data-ek="${k}" aria-pressed="${v.종류===k}">${k}</button>`).join('')}</div><label class="f">이름 (안 적어도 돼요)<input class="in" id="en" maxlength="20" value="${esc(v.이름)}" placeholder="예: 영어 단어, 저녁, 축구"></label><div class="f" style="margin-top:18px;font-weight:700">요일 (여러 개 고를 수 있어요)</div><div class="chips d">${DAYS.map((d,i)=>`<button type="button" data-ed="${i}" aria-pressed="${v.요일.includes(i)}">${d}</button>`).join('')}</div><div class="two"><label class="f">시작<input class="in" type="time" id="es" value="${v.시작}"></label><label class="f">끝<input class="in" type="time" id="ee" value="${v.끝}"></label></div>${m?`<p class="err" role="alert">${m}</p>`:''}<button type="button" class="go" id="eok">시간표에 넣기</button><div style="display:flex;justify-content:space-between"><button type="button" class="txt" id="ex">닫기</button>${E.i!=null?'<button type="button" class="txt del" id="edel">이 칸 지우기</button>':''}</div>`}
+function pull(){E.v.이름=$('#en').value.trim();E.v.시작=$('#es').value;E.v.끝=$('#ee').value}
+$('#dlg').addEventListener('click',e=>{
+ if(e.target===$('#dlg'))return $('#dlg').close();
+ const b=e.target.closest('button');if(!b)return;
+ if(b.id==='ex')return $('#dlg').close();
+ pull();
+ if(b.dataset.ek){E.v.종류=b.dataset.ek;return drawSlot()}
+ if(b.dataset.ed){const i=+b.dataset.ed,a=E.v.요일;a.includes(i)?a.splice(a.indexOf(i),1):a.push(i);return drawSlot()}
+ if(b.id==='edel'){D.시간.splice(E.i,1)}
+ if(b.id==='eok'){if(!E.v.요일.length)return drawSlot('요일을 하나 이상 골라 주세요.');if(!(endMin(E.v.끝)>min(E.v.시작)))return drawSlot('끝나는 시간을 시작보다 늦게 맞춰 주세요. 밤 12시까지 넣을 수 있어요.');E.i!=null?D.시간[E.i]=E.v:D.시간.push(E.v)}
+ save();$('#dlg').close();draw(true)});
+
+/* ---- 단계 ---- */
+const amount=g=>{const a=parseInt(g.시작),b=parseInt(g.끝);return b>=a&&a>0?b-a+1:0};
+const perDay=g=>Math.ceil(amount(g)/WORKDAYS);
+function calc(i){const g=D.목표[i],n=amount(g);if(!n)return '<span class="hint">시작과 끝을 숫자로 적으면 하루 양을 계산해 줘요.</span>';const d=perDay(g),k=+g.교시||1;return `모두 ${n}${g.단위}, <mark>하루 ${d}${g.단위}</mark>${k>1?`, 한 교시에 ${Math.ceil(d/k)}${g.단위}`:''}`}
+const STEPS=[
+ {t:'나는 누구인가요?',h:()=>{const s=D.학생;return fld('이름','학생.이름',{x:20})+fld('학교','학생.학교',{h:'예: 범어초, 오성중',x:20})+`<div class="f" style="margin-top:18px;font-weight:700">지금 학년 <small class="hint">3월에 올라가기 전, 지금 학년이에요.</small></div>`+one('학생.학년',GRADES)+(UNDER14.includes(s.학년)?'<p class="note">중1까지는 보호자 동의가 먼저 필요해요. 보호자께 문자로 간 동의 링크를 눌러 주셨는지 확인해 보세요. 아직이어도 끝까지 적을 수 있고, 적은 내용은 이 휴대폰에 남아 있어요.</p>':'')+
+ '<h3>연락처</h3>'+(s.폰없음?'':fld('내 휴대폰','학생.폰',{t:'tel',h:'010-0000-0000',x:13}))+ck('학생.폰없음','휴대폰이 없어요')+(s.아버지생략?'':fld('아버지 휴대폰','학생.아버지',{t:'tel',h:'010-0000-0000',x:13}))+ck('학생.아버지생략','아버지 번호는 적지 않을게요')+(s.어머니생략?'':fld('어머니 휴대폰','학생.어머니',{t:'tel',h:'010-0000-0000',x:13}))+ck('학생.어머니생략','어머니 번호는 적지 않을게요')+(s.아버지생략||s.어머니생략?`<div class="two">${fld('다른 보호자','학생.기타관계',{h:'예: 할머니',x:10})}${fld('휴대폰','학생.기타',{t:'tel',x:13,a:'다른 보호자 휴대폰'})}</div>`:'')},
+  v:()=>{const s=D.학생,b=[];if(!s.이름?.trim())b.push('학생.이름');if(!s.학교?.trim())b.push('학생.학교');if(!s.폰없음&&!phoneOk(s.폰))b.push('학생.폰');if(!s.아버지생략&&!phoneOk(s.아버지))b.push('학생.아버지');if(!s.어머니생략&&!phoneOk(s.어머니))b.push('학생.어머니');if(s.아버지생략&&s.어머니생략&&!phoneOk(s.기타))b.push('학생.기타');if(b.length)return[b,'빨간 칸을 확인해 주세요. 휴대폰 번호는 010부터 모두 적어요.'];if(!s.학년)return[[],'지금 학년을 골라 주세요.']}},
+ {t:'최근 성적은 어땠나요?',s:'잘했는지 보려는 게 아니라, 어디서부터 시작할지 정하려고 물어봐요. 기억나는 만큼만 적어도 돼요.',h:()=>fld('어떤 시험이었나요?','성적.시험',{h:'예: 2학기 기말고사, 단원평가'})+'<p class="hint" style="margin-top:20px">과목마다 점수나 등급을 적고, 느낌을 골라 주세요.</p>'+SUBJ.map(x=>`<div class="score"><span>${x}</span>${inp(`성적.과목.${x}.점수`,{h:'점수',x:12,a:x+' 점수'})}<div class="seg" role="group" aria-label="${x} 느낌">${['자신','보통','어려움'].map(v=>`<button type="button" data-one="성적.과목.${x}.느낌" data-v="${v}" aria-pressed="${get(D,`성적.과목.${x}.느낌`)===v}">${v}</button>`).join('')}</div></div>`).join(''),
+  v:()=>SUBJ.some(x=>!get(D,`성적.과목.${x}.느낌`))?[[],'다섯 과목 모두 느낌을 하나씩 골라 주세요.']:null},
+ {t:'어떤 학원에 다니나요?',s:'에이치학원 수업, 과외, 학습지도 하나씩 넣어 주세요. 적은 시간은 시간표에 저절로 들어가요.',h:()=>D.학원.map((a,i)=>`<div class="box"><div class="hd"><span>학원 ${i+1}</span><button type="button" class="txt del" data-act="delA" data-i="${i}">지우기</button></div>${one(`학원.${i}.과목`,ASUBJ)}${fld('학원 이름',`학원.${i}.이름`,{x:20})}${a.시간들.map((t,j)=>`<div style="margin-top:16px;font-weight:700">수업 시간${a.시간들.length>1?' '+(j+1):''}</div>${days(`학원.${i}.시간들.${j}.요일`)}<div class="two">${inp(`학원.${i}.시간들.${j}.시작`,{t:'time',a:'시작'})}${inp(`학원.${i}.시간들.${j}.끝`,{t:'time',a:'끝'})}</div>`).join('')}<button type="button" class="txt" data-act="addT" data-i="${i}">요일마다 시간이 달라요</button>${fld('지금 배우는 교재와 진도',`학원.${i}.진도`,{h:'예: 쎈 중2-1, 일차함수'})}${area('숙제',`학원.${i}.숙제`,'예: 쎈 20쪽씩, 영어 단어 50개','한 번에 얼마나 나오는지 적어 주세요.')}${fld('숙제 검사하는 날',`학원.${i}.검사`,{h:'예: 월, 수 수업 시작할 때',x:30})}</div>`).join('')+(D.학원없음?'':`<button type="button" class="go alt" data-act="addA">${D.학원.length?'학원 하나 더 넣기':'학원 넣기'}</button>`)+(D.학원.length?'':ck('학원없음','다니는 학원이 없어요')),
+  v:()=>{if(!D.학원.length)return D.학원없음?null:[[],'학원을 넣거나, 다니는 학원이 없다고 표시해 주세요.'];const b=[];let m='';D.학원.forEach((a,i)=>{if(!a.과목)m='과목을 골라 주세요.';if(!a.이름?.trim())b.push(`학원.${i}.이름`);a.시간들.forEach((t,j)=>{if(!t.요일?.length)m='수업 요일을 골라 주세요.';if(!t.시작)b.push(`학원.${i}.시간들.${j}.시작`);if(!(endMin(t.끝)>min(t.시작)))b.push(`학원.${i}.시간들.${j}.끝`)})});return b.length||m?[b,m||'빨간 칸을 확인해 주세요. 끝나는 시간은 시작보다 늦어야 해요.']:null}},
+ {t:'수학은 어디까지 왔나요?',h:()=>`<div class="two">${sel('다 끝낸 과정','수학.끝낸',COURSES)}${sel('지금 배우는 과정','수학.과정',COURSES)}</div>`+fld('지금 푸는 교재','수학.교재',{h:'예: 개념원리, 쎈'})+fld('지금 배우는 단원','수학.단원',{h:'예: 일차함수의 그래프'})+fld('자꾸 막히는 단원','수학.막힘',{h:'예: 도형의 닮음, 서술형'})+fld('1월 29일까지 끝내고 싶은 곳','수학.목표',{h:'예: 중3-1 이차방정식까지'}),
+  v:()=>{const b=['수학.과정','수학.단원'].filter(p=>!get(D,p));return b.length?[b,'지금 배우는 과정과 단원은 꼭 적어 주세요.']:null}},
+ {t:'나의 일주일',s:'빈 곳을 누르면 칸을 채울 수 있어요. 윈터와 학원은 이미 넣어 두었어요. 숙제할 시간, 밥, 운동, 쉬는 시간까지 넣어 보세요.',h:()=>{const b=blocks(),h=k=>Math.round(b.filter(x=>x.k===k).reduce((a,x)=>a+x.e-x.s,0)/6)/10,c=clashes(b);return grid()+`<div class="key">${KINDS.map((k,i)=>`<span><i class="k${i}"></i>${k}</span>`).join('')}</div><p class="note">일주일에 윈터 ${h(0)}시간, 학원 ${h(1)}시간, 숙제·자습 ${h(2)}시간이에요.</p>`+(c.length?`<p class="note warn">시간이 겹쳐요: ${c.map(esc).join(', ')}. 맞게 적었다면 그대로 두고 선생님께 말해 주세요.</p>`:'')+(D.학원.some(a=>a.숙제)&&!h(2)?'<p class="note warn">학원 숙제를 언제 할지 아직 정하지 않았어요. 숙제·자습 칸을 하나 넣어 보세요.</p>':'')+'<button type="button" class="go alt" data-act="slot">칸 채우기</button>'}},
+ {t:'1월에 무엇을 끝낼까요?',s:'"열심히 하기" 말고, 끝났는지 셀 수 있는 양으로 정해요. 욕심내지 말고 매일 지킬 수 있는 만큼만 넣어요.',h:()=>D.목표.map((g,i)=>`<div class="box"><div class="hd"><span>목표 ${i+1}</span>${D.목표.length>1?`<button type="button" class="txt del" data-act="delG" data-i="${i}">지우기</button>`:''}</div>${one(`목표.${i}.과목`,GSUBJ)}${fld('교재나 할 일',`목표.${i}.무엇`,{h:'예: 쎈 중2-1, 영어 인강, 학원 숙제'})}<div style="margin-top:16px;font-weight:700">어디부터 어디까지</div><div class="two">${inp(`목표.${i}.시작`,{m:'numeric',x:5,h:'시작',a:'시작'})}${inp(`목표.${i}.끝`,{m:'numeric',x:5,h:'끝',a:'끝'})}</div>${one(`목표.${i}.단위`,UNITS)}<div style="margin-top:16px;font-weight:700">하루 4교시 중 몇 교시를 쓸까요?</div>${one(`목표.${i}.교시`,[1,2,3,4])}<p class="calc" id="calc${i}">${calc(i)}</p></div>`).join('')+(D.목표.length<5?'<button type="button" class="go alt" data-act="addG">목표 하나 더 넣기</button>':'')+(()=>{const n=D.목표.reduce((a,g)=>a+(+g.교시||0),0);return `<p class="note${n>4?' warn':''}">하루 4교시 중 ${n}교시를 썼어요. ${n>4?'4교시를 넘었어요. 목표를 줄이거나 양을 줄여 보세요.':n<4?`남은 ${4-n}교시는 학원 숙제에 쓸 수 있어요.`:'딱 맞아요.'}</p>`})()+`<p class="hint" style="margin-top:12px">하루 양은 1월 5일부터 29일까지 수업 19일 중 이틀을 밀린 날을 위해 비워 두고, ${WORKDAYS}일로 나눴어요.</p>`+area('이번 방학에 공부할 내용, 더 있으면 적어 주세요','공부내용','예: 과학 선행, 독서, 한국사 시험'),
+  v:()=>{const b=[];let m='';D.목표.forEach((g,i)=>{if(!g.과목)m='과목을 골라 주세요.';if(!g.무엇?.trim())b.push(`목표.${i}.무엇`);if(!amount(g))b.push(`목표.${i}.시작`,`목표.${i}.끝`)});if(b.length||m)return[b,m||'빨간 칸을 확인해 주세요. 시작과 끝은 숫자로, 끝이 더 커야 해요.'];if(D.목표.reduce((a,g)=>a+(+g.교시||0),0)>4)return[[],'하루는 4교시예요. 교시를 합쳐서 4가 넘지 않게 줄여 주세요.']}},
+ {t:'흔들릴 때 어떻게 할까요?',s:'의지가 약해서가 아니라 누구나 흔들려요. 미리 정해 두면 그 순간에 고민하지 않아도 돼요.',h:()=>IFS.map(([k,l,a])=>`<h3>${l}</h3>${one('만약.'+k,a)}${inp('만약.'+k,{h:'내 방법을 직접 적어도 돼요',a:l,x:60})}`).join('')+fld('1월 29일의 나는','한줄',{h:'예: 쎈 한 권을 끝까지 푼 사람',x:60})+'<h3>우리의 약속</h3>'+PROMISES.map((p,i)=>ck('약속.'+i,p)).join('')+`<div class="note" style="margin-top:22px">${CONSENT}</div>`+ck('동의',UNDER14.includes(D.학생.학년)?'안내를 읽었고, 보호자도 동의하셨어요.':'안내를 읽었고, 동의해요.')+'<input class="hp" tabindex="-1" autocomplete="off" id="hp" aria-hidden="true">',
+  v:()=>{if(IFS.some(([k])=>!D.만약[k]))return[[],'세 가지 상황에 모두 방법을 정해 주세요.'];if(!D.한줄?.trim())return[['한줄'],'1월 29일의 나를 한 줄로 적어 주세요.'];if(PROMISES.some((_,i)=>!D.약속[i]))return[[],'네 가지 약속을 읽고 표시해 주세요. 지키기 어려운 게 있으면 선생님께 먼저 말해 주세요.'];if(!D.동의)return[[],'개인정보 안내를 읽고 표시해 주세요.']}}
+];
+
+/* ---- 화면 ---- */
+function draw(keep){
+ const y=scrollY,a=$('#app');
+ if(mode==='home')a.innerHTML=`<header class="hero"><div class="wrap"><div class="brand">에이치학원 범어점 윈터스쿨 오전반</div><h1>4주 뒤,<br>80칸을 채운 사람이 됩니다</h1><p>하루 4교시, 20일. 50분에 집중하고 10분을 쉬면 한 칸이에요.</p>${board(6)}</div></header><main class="wrap main"><h2>첫날 준비, 20분이면 돼요</h2><p class="sub">학교와 학원, 일주일 시간표, 1월 목표를 적어요. 적는 동안 이 휴대폰에 저장되니 중간에 멈춰도 괜찮아요.</p><button class="go" data-act="start">${D.학생.이름?'이어서 적기':'시작하기'}</button><button class="go alt" data-act="parent">보호자 동의하기</button>${D.학생.이름?'<button class="txt del" data-act="wipe">이 휴대폰에 적은 내용 지우기</button>':''}</main>`;
+ else if(mode==='parent')a.innerHTML=`<header class="hero"><div class="wrap"><div class="brand">에이치학원 범어점 윈터스쿨 오전반</div><h1 style="font-size:32px">보호자 동의</h1><p>1월 4일 첫날, 학생이 직접 자기 시간표와 목표를 적습니다. 그 전에 보호자의 동의를 받습니다.</p></div></header><main class="wrap main" style="padding-bottom:50px"><div class="note" style="margin-top:0">${CONSENT}</div>${fld('학생 이름','학생이름',{x:20})}${fld('보호자 이름','보호자이름',{x:20})}<div style="margin-top:18px;font-weight:700">학생과의 관계</div>${one('관계',['어머니','아버지','그 밖의 법정대리인'])}${fld('보호자 휴대폰','보호자폰',{t:'tel',h:'010-0000-0000',x:13,s:'동의가 확인되면 학원에서 이 번호로 확인 문자를 보내 드려요.'})}${area('학원이 알아 두면 좋은 점','전할말','예: 하원 방법, 여행으로 빠지는 날','안 적으셔도 돼요.')}${ck('동의','저는 위 학생의 법정대리인이며, 개인정보 수집·이용에 동의합니다.')}<input class="hp" tabindex="-1" autocomplete="off" id="hp" aria-hidden="true">${err?`<p class="err" role="alert">${err}</p>`:''}<button class="go" data-act="consent" ${busy?'disabled':''}>${busy?'보내는 중':'동의 보내기'}</button></main>`;
+ else if(mode==='pdone')a.innerHTML=`<header class="hero"><div class="wrap"><div class="brand">에이치학원 범어점 윈터스쿨 오전반</div><h1>동의를 받았습니다</h1><p>학원에서 확인 문자를 보내 드립니다. 1월 4일 월요일 오전 9시 전까지 등원하면 됩니다. 문의는 053-741-5369로 주세요.</p></div></header>`;
+ else if(mode==='done')a.innerHTML=`<header class="hero"><div class="wrap"><div class="brand">${esc(D.학생.이름)}의 1월</div><h1>${esc(D.한줄)}</h1><p>제출했어요. 이 화면을 캡처해 두고, 오늘 할 양을 플래너 1교시 칸에 적어 보세요.</p>${board(0)}</div></header><main class="wrap main" style="padding-bottom:50px"><h2>하루에 이만큼</h2><ul class="plan">${D.목표.map(g=>`<li><b>${esc(g.과목)} ${perDay(g)}${esc(g.단위)}</b> (${esc(g.교시)}교시)<br>${esc(g.무엇)} ${esc(g.시작)}~${esc(g.끝)}${esc(g.단위)}</li>`).join('')}</ul><h3>흔들릴 때</h3><ul class="plan">${IFS.map(([k,l])=>`<li>${l} <b>${esc(D.만약[k])}</b></li>`).join('')}</ul><button class="go alt" data-act="finish">다 봤어요, 이 휴대폰에서 지우기</button></main>`;
+ else{const s=STEPS[step];a.innerHTML=`<div class="top"><div class="wrap"><div class="prog" aria-hidden="true">${STEPS.map((_,i)=>`<i class="${i<=step?'on':''}"></i>`).join('')}</div><span>${step+1} / ${STEPS.length}</span></div></div><main class="wrap main"><h2 tabindex="-1">${s.t}</h2>${s.s?`<p class="sub">${s.s}</p>`:''}${s.h()}${err?`<p class="err" role="alert">${err}</p>`:''}</main><nav class="nav"><div class="wrap"><button class="go alt" data-act="prev">이전</button><button class="go" data-act="next" ${busy?'disabled':''}>${busy?'보내는 중':step===STEPS.length-1?'제출하기':'다음'}</button></div></nav>`}
+ scrollTo(0,keep?y:0)}
+function fail(b,m){bad=b;err=m;draw(true);const x=$('.in.bad')||$('.err');x&&x.scrollIntoView({block:'center'})}
+async function send(body,ok){
+ if(!API)return fail([],'지금은 미리보기라서 보내지 않았어요. 적은 내용은 이 휴대폰에 남아 있어요.');
+ busy=true;err='';draw(true);let m='';
+ try{const r=await fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({...body,website:$('#hp')?.value||''})});const j=await r.json();if(!j.ok)m=j.오류||'저장하지 못했어요. 선생님께 말해 주세요.'}
+ catch(e){m='인터넷이 끊겨 보내지 못했어요. 연결을 확인하고 다시 눌러 주세요. 적은 내용은 남아 있어요.'}
+ busy=false;m?fail([],m):ok()}
+const go=(m,s)=>{mode=m;step=s??-1;err='';bad=[];draw()};
+document.addEventListener('input',e=>{const p=e.target.dataset?.p;if(!p)return;set(root(),p,e.target.type==='checkbox'?e.target.checked:e.target.value);if(mode==='step')save();
+ const g=/^목표\.(\d+)\./.exec(p);if(g){const c=$('#calc'+g[1]);if(c)c.innerHTML=calc(+g[1])}
+ const w=/^만약\./.test(p);if(w)document.querySelectorAll(`[data-one="${p}"]`).forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===e.target.value));
+ if('r' in e.target.dataset){err='';bad=[];draw(true)}});
+document.addEventListener('click',e=>{
+ if(e.target.closest('dialog'))return;
+ const b=e.target.closest('button'),d=b?.dataset||{};
+ if(!b){const c=e.target.closest('[data-col]');if(c)openSlot(null,+c.dataset.col,Math.min(23,7+Math.floor((e.clientY-c.getBoundingClientRect().top)/40)));return}
+ if(d.one){set(root(),d.one,/교시$/.test(d.one)?+d.v:d.v);if(mode==='step')save();err='';bad=[];return draw(true)}
+ if(d.day){const a=get(D,d.day),i=+d.v;a.includes(i)?a.splice(a.indexOf(i),1):a.push(i);save();return draw(true)}
+ if(d.t)return openSlot(+d.t);
+ if(d.a)return go('step',2);
+ const i=+d.i;
+ switch(d.act){
+  case'start':return go('step',0);
+  case'parent':C={};return go('parent');
+  case'wipe':if(b.dataset.sure){localStorage.removeItem(KEY);D=blank();return go('home')}b.dataset.sure=1;b.textContent='한 번 더 누르면 모두 지워져요';return;
+  case'finish':localStorage.removeItem(KEY);D=blank();return go('home');
+  case'addA':D.학원.push({시간들:[{요일:[],시작:'',끝:''}]});break;
+  case'delA':D.학원.splice(i,1);break;
+  case'addT':D.학원[i].시간들.push({요일:[],시작:'',끝:''});break;
+  case'addG':D.목표.push({단위:'쪽',교시:1});break;
+  case'delG':D.목표.splice(i,1);break;
+  case'slot':return openSlot(null,0,14);
+  case'prev':return step?go('step',step-1):go('home');
+  case'next':{const r=STEPS[step].v?.();if(r)return fail(r[0],r[1]);if(step<STEPS.length-1)return go('step',step+1);return send({종류:'학생',...D,시간표:blocks().map(x=>({요일:DAYS[x.d],시작:x.s,끝:x.e,종류:KINDS[x.k],이름:x.n})),목표계산:D.목표.map(g=>({총량:amount(g),하루:perDay(g)}))},()=>go('done'))}
+  case'consent':{const q=[];if(!C.학생이름?.trim())q.push('학생이름');if(!C.보호자이름?.trim())q.push('보호자이름');if(!phoneOk(C.보호자폰))q.push('보호자폰');if(q.length)return fail(q,'빨간 칸을 확인해 주세요.');if(!C.관계)return fail([],'학생과의 관계를 골라 주세요.');if(!C.동의)return fail([],'동의 칸을 눌러 주세요.');return send({종류:'동의',...C},()=>go('pdone'))}
+  default:return}
+ save();err='';bad=[];draw(true)});
+addEventListener('hashchange',()=>{if(location.hash==='#parent'){C={};go('parent')}else go('home')});
+draw();
+</script>
+</body>
+</html>
