@@ -1,0 +1,34 @@
+[
+ [
+  "const API=/^https:\\/\\/script\\.google\\.com\\/macros\\/s\\/[\\w-]+\\/exec$/.test(D.api||'')?D.api:'';",
+  "const API=/^https:\\/\\/(dev\\.)?samz\\.io\\/api\\/v1\\/public\\/academy-pages\\/[a-z0-9-]+\\/site$/.test(D.api||'')?D.api:''; // 반·마감·신청은 samz와 이어짐"
+ ],
+ [
+  "const cats=CATS.filter(([k])=>k==='all'||D.rows.some(r=>inCat(r,k)));\nif(!cats.some(([k])=>k===st.c))st.c='all';",
+  "let cats=[];\nfunction setCats(){cats=CATS.filter(([k])=>k==='all'||D.rows.some(r=>inCat(r,k)));if(!cats.some(([k])=>k===st.c))st.c='all';}\nsetCats();"
+ ],
+ [
+  "const d={지점:BRANCH,반이름:baseKey(r),",
+  "const d={지점:BRANCH,코드:r.code||'',반이름:baseKey(r),"
+ ],
+ [
+  "$('fErr').textContent='';const b=$('fSend');b.disabled=notOpen();",
+  "$('fErr').textContent='';const b=$('fSend');b.disabled=notOpen()||r.enroll==='before'||(r.enroll==='closed'&&r.enrollLabel==='마감');"
+ ],
+ [
+  "b.textContent=notOpen()?'지금은 신청을 받지 않아요':",
+  "b.textContent=notOpen()?'지금은 신청을 받지 않아요':r.enroll==='before'?'아직 신청을 받지 않아요':r.enroll==='closed'&&r.enrollLabel==='마감'?'마감된 반이에요':"
+ ],
+ [
+  "IDS[x.branch+' · '+baseKey(x)]===id)",
+  "(IDS[x.branch+' · '+baseKey(x)]===id||String(x.code||'').toUpperCase()===id))"
+ ],
+ [
+  "const b=[...document.querySelectorAll('button.cls')].find(x=>ALL[+x.dataset.i]===r);if(b)b.scrollIntoView({block:'center'});\n  openSheet(r);}",
+  "const b=[...document.querySelectorAll('button.cls')].find(x=>ALL[+x.dataset.i]===r);if(b)b.scrollIntoView({block:'center'});\n  if(!sheet.open)openSheet(r);}"
+ ],
+ [
+  "// 마감 상태는 따로 status.json에서 읽음(매시간 자동 갱신). 입력양식에 직접 적은 마감·대기는 그대로\nD.rows.forEach(r=>{r._e=r.enroll||'';r._l=r.enrollLabel||'';});\n(API?fetch(API).then(x=>x.json()).then(j=>{if(!j||!j.ok)return null;notOpenFlag.v=j.신청받는중===false;const s={};(j.반||[]).forEach(c=>{s[c.지점+' · '+c.신청서이름]=/마감/.test(c.상태)?'closed':/임박/.test(c.상태)?'soon':'';});return {s};}):fetch('status.json?t='+Date.now(),{cache:'no-store'}).then(x=>x.ok?x.json():null)).then(S=>{\n  const m=S&&S.s&&typeof S.s==='object'?S.s:null;if(!m)return;\n  D.rows.forEach(r=>{\n    if(r._e==='closed'||r._e==='wait')return;\n    const v=m[r.branch+' · '+baseKey(r)];\n    if(v==='closed'){r.enroll='closed';r.enrollLabel='마감 · 대기 가능';}\n    else if(v==='soon'){r.enroll='soon';r.enrollLabel='마감임박';}\n    else{r.enroll=r._e;r.enrollLabel=r._l;}\n  });\n  render();\n}).catch(()=>{});\n",
+  "// 반·선생님·시간·마감은 samz에서 읽음. 못 읽으면 이 파일에 적힌 시간표를 그대로 보여 줌\nif(API)fetch(API).then(x=>x.json()).then(j=>{\n  if(!j||!j.ok||!Array.isArray(j.rows))return;\n  notOpenFlag.v=j.신청받는중===false;\n  const old=new Map(D.rows.map(r=>[r.branch+' · '+baseKey(r),r]));\n  const tidy=t=>String(t||'').replace(/예비|\\s*전체/g,'').split('·').sort().join('·'); // 같은 대상이면 이 파일의 표기(예비초5 등)를 그대로\n  const next=j.rows.map(r=>{const o=old.get(r.branch+' · '+baseKey(r)),same=o&&tidy(o.target)===tidy(r.target);return o?{...o,...r,target:same?o.target:r.target,levels:same?o.levels:r.levels,sf:[...new Set([...o.sf,...r.sf])],tags:o.tags,texts:o.texts}:r;});\n  D.rows.splice(0,D.rows.length,...next);D.rows.forEach((r,i)=>r._i=i);\n  setCats();render();\n  if(sheet.open&&cur){const r=D.rows.find(x=>x.branch===cur.branch&&baseKey(x)===baseKey(cur));if(r){cur=r;if(!$('shFormBox').hidden)resetForm(r);}}\n  else openFromHash();\n}).catch(()=>{});\n"
+ ]
+]
