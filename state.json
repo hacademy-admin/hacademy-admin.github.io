@@ -1,0 +1,3354 @@
+{
+"ids": {},
+"last": {
+"2a29rx": {
+"book": "",
+"branch": "범어점",
+"close": "1.29(금)",
+"code": "2a29rx",
+"days": "월~금",
+"enroll": "",
+"enrollLabel": "",
+"group": "윈터스쿨",
+"inJan": false,
+"inWin": true,
+"levels": [
+"중등",
+"고등"
+],
+"name": "윈터 오후반",
+"ongoing": false,
+"open": "1.4(월)",
+"sf": [
+"윈터오후반",
+"중등고등절대몰입",
+"절대몰입",
+"범어점",
+"중1,중2,중3,고1,고2,고3"
+],
+"start": 840,
+"student": "14:00–18:00",
+"subject": "절대몰입",
+"tags": [
+"중등고등절대몰입"
+],
+"target": "중등·고등",
+"teacher": "",
+"texts": [
+"윈터 오후반"
+],
+"winter": true
+},
+"2ejhxj": {
+"book": "",
+"branch": "범어점",
+"close": "2027.11.13(토)",
+"code": "2ejhxj",
+"days": "토·일",
+"enroll": "",
+"enrollLabel": "",
+"group": "고3",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "수능 수학 완성반",
+"ongoing": false,
+"open": "1.2(토)",
+"sf": [
+"수능수학완성반",
+"고등수학",
+"수학",
+"이지훈",
+"이지훈선생님",
+"이지훈t",
+"범어점",
+"고3"
+],
+"start": 600,
+"student": "10:00–13:00",
+"subject": "수학",
+"tags": [
+"고등수학"
+],
+"target": "고3",
+"teacher": "이지훈",
+"texts": [
+"수능 수학 완성반"
+],
+"winter": false
+},
+"2f2zcm": {
+"book": "완자+자체교재",
+"branch": "경동점",
+"close": "2027.7.9(금)",
+"code": "2f2zcm",
+"days": "금",
+"enroll": "",
+"enrollLabel": "",
+"group": "중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"중등"
+],
+"name": "고등물리 (중등 대상)",
+"ongoing": false,
+"open": "1.8(금)",
+"sf": [
+"고등물리(중등대상)",
+"중등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"경동점",
+"중1,중2,중3"
+],
+"start": 1110,
+"student": "18:30–21:00",
+"subject": "과학",
+"tags": [
+"중등과학"
+],
+"target": "중등",
+"teacher": "송지헌",
+"texts": [
+"고등물리 (중등 대상)"
+],
+"winter": false
+},
+"2qy5bc": {
+"book": "개념원리, 자체교재",
+"branch": "범어점",
+"close": "1.25(월)",
+"code": "2qy5bc",
+"days": "월·목",
+"enroll": "",
+"enrollLabel": "",
+"group": "고등",
+"inJan": false,
+"inWin": true,
+"levels": [
+"고등"
+],
+"name": "공통수학1 고난도 특강",
+"ongoing": false,
+"open": "1.4(월)",
+"sf": [
+"공통수학1고난도특강",
+"고등수학",
+"수학",
+"이지훈",
+"이지훈선생님",
+"이지훈t",
+"범어점",
+"고1,고2,고3"
+],
+"start": 780,
+"student": "13:00–16:00",
+"subject": "수학",
+"tags": [
+"고등수학"
+],
+"target": "고등",
+"teacher": "이지훈",
+"texts": [
+"공통수학1 고난도 특강"
+],
+"winter": false
+},
+"37m4dc": {
+"book": "자체교재",
+"branch": "범어점",
+"close": "2.24(수)",
+"code": "37m4dc",
+"days": "수",
+"enroll": "",
+"enrollLabel": "",
+"group": "고3",
+"inJan": false,
+"inWin": true,
+"levels": [
+"고등"
+],
+"name": "수능 문제풀이반",
+"ongoing": false,
+"open": "1.6(수)",
+"sf": [
+"수능문제풀이반",
+"고등과학",
+"과학",
+"오영웅",
+"오영웅선생님",
+"오영웅t",
+"범어점",
+"고3"
+],
+"start": 600,
+"student": "10:00–13:00",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고3",
+"teacher": "오영웅",
+"texts": [
+"수능 문제풀이반"
+],
+"winter": false
+},
+"3aq7mj": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2027.12.4(토)",
+"code": "3aq7mj",
+"days": "토",
+"enroll": "",
+"enrollLabel": "",
+"group": "고1",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "통합과학 내신반",
+"ongoing": true,
+"open": "12.26(토)",
+"sf": [
+"통합과학내신반",
+"고등과학",
+"과학",
+"김민경",
+"김민경선생님",
+"김민경t",
+"범어점",
+"고1"
+],
+"start": 810,
+"student": "13:30–16:00",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고1",
+"teacher": "김민경",
+"texts": [
+"통합과학 내신반"
+],
+"winter": false
+},
+"3kt9mn": {
+"book": "",
+"branch": "범어점",
+"close": "2027.7.10(토)",
+"code": "3kt9mn",
+"days": "토·일",
+"enroll": "",
+"enrollLabel": "",
+"group": "고1",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "공통수학 내신반",
+"ongoing": false,
+"open": "1.2(토)",
+"sf": [
+"공통수학내신반",
+"고등수학",
+"수학",
+"이지훈",
+"이지훈선생님",
+"이지훈t",
+"범어점",
+"고1"
+],
+"start": 1140,
+"student": "19:00–22:00",
+"subject": "수학",
+"tags": [
+"고등수학"
+],
+"target": "고1",
+"teacher": "이지훈",
+"texts": [
+"공통수학 내신반"
+],
+"winter": false
+},
+"3tksgs": {
+"book": "",
+"branch": "범어점",
+"close": "2027.7.9(금)",
+"code": "3tksgs",
+"days": "화·금",
+"enroll": "",
+"enrollLabel": "",
+"group": "고1",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "공통수학 내신반",
+"ongoing": false,
+"open": "1.5(화)",
+"sf": [
+"공통수학내신반",
+"고등수학",
+"수학",
+"이지훈",
+"이지훈선생님",
+"이지훈t",
+"범어점",
+"고1"
+],
+"start": 1080,
+"student": "18:00–22:00",
+"subject": "수학",
+"tags": [
+"고등수학"
+],
+"target": "고1",
+"teacher": "이지훈",
+"texts": [
+"공통수학 내신반"
+],
+"winter": false
+},
+"43c86b": {
+"book": "개별교재+자체교재",
+"branch": "경동점",
+"close": "",
+"code": "43c86b",
+"days": "화",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등",
+"중등"
+],
+"name": "중등수학 개별 관리",
+"ongoing": false,
+"open": "1.5(화)",
+"sf": [
+"중등수학개별관리",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"경동점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 1080,
+"student": "18:00–20:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"중등수학 개별 관리"
+],
+"winter": false
+},
+"4ercxs": {
+"book": "",
+"branch": "범어점",
+"close": "2027.7.8(목)",
+"code": "4ercxs",
+"days": "월·목",
+"enroll": "",
+"enrollLabel": "",
+"group": "중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"중등"
+],
+"name": "공수 진도반",
+"ongoing": false,
+"open": "1.4(월)",
+"sf": [
+"공수진도반",
+"중등수학",
+"수학",
+"이지훈",
+"이지훈선생님",
+"이지훈t",
+"범어점",
+"중1,중2,중3"
+],
+"start": 960,
+"student": "16:00–19:00",
+"subject": "수학",
+"tags": [
+"중등수학"
+],
+"target": "중등",
+"teacher": "이지훈",
+"texts": [
+"공수 진도반"
+],
+"winter": false
+},
+"4jyyxf": {
+"book": "개별교재+자체교재",
+"branch": "범어점",
+"close": "",
+"code": "4jyyxf",
+"days": "월",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등",
+"중등"
+],
+"name": "중등수학 개별 관리",
+"ongoing": false,
+"open": "1.4(월)",
+"sf": [
+"중등수학개별관리",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"범어점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 960,
+"student": "16:00–18:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"중등수학 개별 관리"
+],
+"winter": false
+},
+"4t3594": {
+"book": "개별교재+자체교재",
+"branch": "경동점",
+"close": "",
+"code": "4t3594",
+"days": "금",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등",
+"중등"
+],
+"name": "초등수학 개별 관리",
+"ongoing": false,
+"open": "1.8(금)",
+"sf": [
+"초등수학개별관리",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"경동점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 1080,
+"student": "18:00–20:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"초등수학 개별 관리"
+],
+"winter": false
+},
+"4vz2fb": {
+"book": "",
+"branch": "경동점",
+"close": "2.23(화)",
+"code": "4vz2fb",
+"days": "화",
+"enroll": "",
+"enrollLabel": "",
+"group": "중·고등",
+"inJan": false,
+"inWin": true,
+"levels": [
+"중등",
+"고등"
+],
+"name": "물리학",
+"ongoing": false,
+"open": "1.5(화)",
+"sf": [
+"물리학",
+"중등고등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"경동점",
+"중1,중2,중3,고1"
+],
+"start": 750,
+"student": "12:30–15:00",
+"subject": "과학",
+"tags": [
+"중등고등과학"
+],
+"target": "중등·고1",
+"teacher": "송지헌",
+"texts": [
+"물리학"
+],
+"winter": false
+},
+"54ec65": {
+"book": "자체교재",
+"branch": "경동점",
+"close": "2027.7.6(화)",
+"code": "54ec65",
+"days": "화",
+"enroll": "",
+"enrollLabel": "",
+"group": "초등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등"
+],
+"name": "중등과학 개념반",
+"ongoing": false,
+"open": "1.5(화)",
+"sf": [
+"중등과학개념반",
+"초등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"경동점",
+"초5,초6"
+],
+"start": 870,
+"student": "14:30–17:00",
+"subject": "과학",
+"tags": [
+"초등과학"
+],
+"target": "초5·초6",
+"teacher": "송지헌",
+"texts": [
+"중등과학 개념반"
+],
+"winter": false
+},
+"5kzvbj": {
+"book": "",
+"branch": "범어점",
+"close": "2027.7.8(목)",
+"code": "5kzvbj",
+"days": "월·목",
+"enroll": "",
+"enrollLabel": "",
+"group": "고등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "공통수학 내신반",
+"ongoing": false,
+"open": "1.4(월)",
+"sf": [
+"공통수학내신반",
+"고등수학",
+"수학",
+"이지훈",
+"이지훈선생님",
+"이지훈t",
+"범어점",
+"고1,고2,고3"
+],
+"start": 1080,
+"student": "18:00–22:00",
+"subject": "수학",
+"tags": [
+"고등수학"
+],
+"target": "고등",
+"teacher": "이지훈",
+"texts": [
+"공통수학 내신반"
+],
+"winter": false
+},
+"5p7nbq": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2027.7.4(일)",
+"code": "5p7nbq",
+"days": "일",
+"enroll": "",
+"enrollLabel": "",
+"group": "고2",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "물리 내신반",
+"ongoing": false,
+"open": "1.3(일)",
+"sf": [
+"물리내신반",
+"고등과학",
+"과학",
+"오영웅",
+"오영웅선생님",
+"오영웅t",
+"범어점",
+"고2"
+],
+"start": 600,
+"student": "10:00–13:00",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고2",
+"teacher": "오영웅",
+"texts": [
+"물리 내신반"
+],
+"winter": false
+},
+"5qg6kv": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2027.7.10(토)",
+"code": "5qg6kv",
+"days": "토",
+"enroll": "",
+"enrollLabel": "",
+"group": "고2",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "물리 내신반",
+"ongoing": false,
+"open": "1.2(토)",
+"sf": [
+"물리내신반",
+"고등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"범어점",
+"고2"
+],
+"start": 750,
+"student": "12:30–15:00",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고2",
+"teacher": "송지헌",
+"texts": [
+"물리 내신반"
+],
+"winter": false
+},
+"5ycphz": {
+"book": "개념원리, 자체교재",
+"branch": "범어점",
+"close": "1.26(화)",
+"code": "5ycphz",
+"days": "화·금",
+"enroll": "",
+"enrollLabel": "",
+"group": "고등",
+"inJan": false,
+"inWin": true,
+"levels": [
+"고등"
+],
+"name": "공통수학2 고난도 특강",
+"ongoing": false,
+"open": "1.5(화)",
+"sf": [
+"공통수학2고난도특강",
+"고등수학",
+"수학",
+"이지훈",
+"이지훈선생님",
+"이지훈t",
+"범어점",
+"고1,고2,고3"
+],
+"start": 780,
+"student": "13:00–16:00",
+"subject": "수학",
+"tags": [
+"고등수학"
+],
+"target": "고등",
+"teacher": "이지훈",
+"texts": [
+"공통수학2 고난도 특강"
+],
+"winter": false
+},
+"695z6y": {
+"book": "개별교재+자체교재",
+"branch": "경동점",
+"close": "",
+"code": "695z6y",
+"days": "화",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등",
+"중등"
+],
+"name": "초등수학 개별 관리",
+"ongoing": false,
+"open": "1.5(화)",
+"sf": [
+"초등수학개별관리",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"경동점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 840,
+"student": "14:00–16:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"초등수학 개별 관리"
+],
+"winter": false
+},
+"6pghdf": {
+"book": "완자기출픽+자체교재",
+"branch": "범어점",
+"close": "2027.12.8(수)",
+"code": "6pghdf",
+"days": "수",
+"enroll": "",
+"enrollLabel": "",
+"group": "고1",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "통합과학 내신반",
+"ongoing": false,
+"open": "1.6(수)",
+"sf": [
+"통합과학내신반",
+"고등과학",
+"과학",
+"오영웅",
+"오영웅선생님",
+"오영웅t",
+"범어점",
+"고1"
+],
+"start": 1140,
+"student": "19:00–21:30",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고1",
+"teacher": "오영웅",
+"texts": [
+"통합과학 내신반"
+],
+"winter": false
+},
+"7mc84t": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2027.7.4(일)",
+"code": "7mc84t",
+"days": "일",
+"enroll": "",
+"enrollLabel": "",
+"group": "중·고등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"중등",
+"고등"
+],
+"name": "고등화학 (중등 대상)",
+"ongoing": true,
+"open": "12.27(일)",
+"sf": [
+"고등화학(중등대상)",
+"중등고등과학",
+"과학",
+"김민경",
+"김민경선생님",
+"김민경t",
+"범어점",
+"중1,중2,중3,고1"
+],
+"start": 810,
+"student": "13:30–16:00",
+"subject": "과학",
+"tags": [
+"중등고등과학"
+],
+"target": "중등·고1",
+"teacher": "김민경",
+"texts": [
+"고등화학 (중등 대상)"
+],
+"winter": false
+},
+"8fn9w3": {
+"book": "",
+"branch": "범어점",
+"close": "2027.7.10(토)",
+"code": "8fn9w3",
+"days": "토·일",
+"enroll": "",
+"enrollLabel": "",
+"group": "고2",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "대수 내신반",
+"ongoing": false,
+"open": "1.2(토)",
+"sf": [
+"대수내신반",
+"고등수학",
+"수학",
+"이지훈",
+"이지훈선생님",
+"이지훈t",
+"범어점",
+"고2"
+],
+"start": 960,
+"student": "16:00–19:00",
+"subject": "수학",
+"tags": [
+"고등수학"
+],
+"target": "고2",
+"teacher": "이지훈",
+"texts": [
+"대수 내신반"
+],
+"winter": false
+},
+"8tn4tc": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2027.7.10(토)",
+"code": "8tn4tc",
+"days": "토",
+"enroll": "",
+"enrollLabel": "",
+"group": "고2",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "화학 내신반",
+"ongoing": true,
+"open": "12.26(토)",
+"sf": [
+"화학내신반",
+"고등과학",
+"과학",
+"김민경",
+"김민경선생님",
+"김민경t",
+"범어점",
+"고2"
+],
+"start": 960,
+"student": "16:00–19:00",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고2",
+"teacher": "김민경",
+"texts": [
+"화학 내신반"
+],
+"winter": false
+},
+"8ykr2u": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2027.7.4(일)",
+"code": "8ykr2u",
+"days": "일",
+"enroll": "",
+"enrollLabel": "",
+"group": "고2",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "생명과학 내신반",
+"ongoing": true,
+"open": "12.27(일)",
+"sf": [
+"생명과학내신반",
+"고등과학",
+"과학",
+"김민경",
+"김민경선생님",
+"김민경t",
+"범어점",
+"고2"
+],
+"start": 960,
+"student": "16:00–19:00",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고2",
+"teacher": "김민경",
+"texts": [
+"생명과학 내신반"
+],
+"winter": false
+},
+"9rg6ny": {
+"book": "완자기출픽+자체교재",
+"branch": "범어점",
+"close": "2.24(수)",
+"code": "9rg6ny",
+"days": "수",
+"enroll": "",
+"enrollLabel": "",
+"group": "중·고등",
+"inJan": false,
+"inWin": true,
+"levels": [
+"중등",
+"고등"
+],
+"name": "물리 특강",
+"ongoing": false,
+"open": "1.6(수)",
+"sf": [
+"물리특강",
+"중등고등과학",
+"과학",
+"오영웅",
+"오영웅선생님",
+"오영웅t",
+"범어점",
+"중1,중2,중3,고1,고2,고3"
+],
+"start": 780,
+"student": "13:00–16:00",
+"subject": "과학",
+"tags": [
+"중등고등과학"
+],
+"target": "중등·고등",
+"teacher": "오영웅",
+"texts": [
+"물리 특강"
+],
+"winter": false
+},
+"9tvk6x": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2027.7.10(토)",
+"code": "9tvk6x",
+"days": "토",
+"enroll": "",
+"enrollLabel": "",
+"group": "고3",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "유전 내신반",
+"ongoing": true,
+"open": "12.26(토)",
+"sf": [
+"유전내신반",
+"고등과학",
+"과학",
+"김민경",
+"김민경선생님",
+"김민경t",
+"범어점",
+"고3"
+],
+"start": 600,
+"student": "10:00–13:00",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고3",
+"teacher": "김민경",
+"texts": [
+"유전 내신반"
+],
+"winter": false
+},
+"ahx5sn": {
+"book": "",
+"branch": "경동점",
+"close": "1.29(금)",
+"code": "ahx5sn",
+"days": "월~금",
+"enroll": "",
+"enrollLabel": "",
+"group": "윈터스쿨",
+"inJan": false,
+"inWin": true,
+"levels": [
+"초등",
+"중등",
+"고등"
+],
+"name": "윈터 오전반",
+"ongoing": false,
+"open": "1.4(월)",
+"sf": [
+"윈터오전반",
+"초등중등고등절대몰입",
+"절대몰입",
+"경동점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3,고1,고2,고3"
+],
+"start": 540,
+"student": "09:00–13:00",
+"subject": "절대몰입",
+"tags": [
+"초등중등고등절대몰입"
+],
+"target": "초등·중등·고등",
+"teacher": "",
+"texts": [
+"윈터 오전반"
+],
+"winter": true
+},
+"aj9473": {
+"book": "",
+"branch": "범어점",
+"close": "2027.7.9(금)",
+"code": "aj9473",
+"days": "화·금",
+"enroll": "",
+"enrollLabel": "",
+"group": "중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"중등"
+],
+"name": "중등수학 진도반",
+"ongoing": false,
+"open": "1.5(화)",
+"sf": [
+"중등수학진도반",
+"중등수학",
+"수학",
+"이지훈",
+"이지훈선생님",
+"이지훈t",
+"범어점",
+"중1,중2,중3"
+],
+"start": 960,
+"student": "16:00–19:00",
+"subject": "수학",
+"tags": [
+"중등수학"
+],
+"target": "중등",
+"teacher": "이지훈",
+"texts": [
+"중등수학 진도반"
+],
+"winter": false
+},
+"annh9w": {
+"book": "완자+자체교재",
+"branch": "경동점",
+"close": "2027.7.6(화)",
+"code": "annh9w",
+"days": "화",
+"enroll": "",
+"enrollLabel": "",
+"group": "중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"중등"
+],
+"name": "물리2 개념반",
+"ongoing": false,
+"open": "1.5(화)",
+"sf": [
+"물리2개념반",
+"중등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"경동점",
+"중1,중2,중3"
+],
+"start": 990,
+"student": "16:30–19:00",
+"subject": "과학",
+"tags": [
+"중등과학"
+],
+"target": "중등",
+"teacher": "송지헌",
+"texts": [
+"물리2 개념반"
+],
+"winter": false
+},
+"awfxch": {
+"book": "",
+"branch": "범어점",
+"close": "2.25(목)",
+"code": "awfxch",
+"days": "목",
+"enroll": "",
+"enrollLabel": "",
+"group": "중·고등",
+"inJan": false,
+"inWin": true,
+"levels": [
+"중등",
+"고등"
+],
+"name": "물리학",
+"ongoing": false,
+"open": "1.7(목)",
+"sf": [
+"물리학",
+"중등고등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"범어점",
+"중1,중2,중3,고1"
+],
+"start": 750,
+"student": "12:30–15:00",
+"subject": "과학",
+"tags": [
+"중등고등과학"
+],
+"target": "중등·고1",
+"teacher": "송지헌",
+"texts": [
+"물리학"
+],
+"winter": false
+},
+"b6nqh6": {
+"book": "",
+"branch": "범어점",
+"close": "2027.7.10(토)",
+"code": "b6nqh6",
+"days": "토·일",
+"enroll": "",
+"enrollLabel": "",
+"group": "고1",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "공통수학 내신반",
+"ongoing": false,
+"open": "1.2(토)",
+"sf": [
+"공통수학내신반",
+"고등수학",
+"수학",
+"이지훈",
+"이지훈선생님",
+"이지훈t",
+"범어점",
+"고1"
+],
+"start": 1020,
+"student": "17:00–20:00",
+"subject": "수학",
+"tags": [
+"고등수학"
+],
+"target": "고1",
+"teacher": "이지훈",
+"texts": [
+"공통수학 내신반"
+],
+"winter": false
+},
+"bbxneq": {
+"book": "자체교재",
+"branch": "범어점",
+"close": "",
+"code": "bbxneq",
+"days": "일",
+"enroll": "",
+"enrollLabel": "",
+"group": "중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"중등"
+],
+"name": "중등과학 2학년 과정 6개월 완성반",
+"ongoing": false,
+"open": "1.3(일)",
+"sf": [
+"중등과학2학년과정6개월완성반",
+"중등과학",
+"과학",
+"오영웅",
+"오영웅선생님",
+"오영웅t",
+"범어점",
+"중1,중2,중3"
+],
+"start": 780,
+"student": "13:00–15:30",
+"subject": "과학",
+"tags": [
+"중등과학"
+],
+"target": "중등",
+"teacher": "오영웅",
+"texts": [
+"중등과학 2학년 과정 6개월 완성반"
+],
+"winter": false
+},
+"bq7369": {
+"book": "개별교재+자체교재",
+"branch": "범어점",
+"close": "",
+"code": "bq7369",
+"days": "월",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등",
+"중등"
+],
+"name": "초등수학 개별 관리",
+"ongoing": false,
+"open": "1.4(월)",
+"sf": [
+"초등수학개별관리",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"범어점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 840,
+"student": "14:00–16:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"초등수학 개별 관리"
+],
+"winter": false
+},
+"cs6cqg": {
+"book": "개별교재+자체교재",
+"branch": "범어점",
+"close": "",
+"code": "cs6cqg",
+"days": "수",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등",
+"중등"
+],
+"name": "초등수학 개별 관리",
+"ongoing": false,
+"open": "1.6(수)",
+"sf": [
+"초등수학개별관리",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"범어점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 840,
+"student": "14:00–16:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"초등수학 개별 관리"
+],
+"winter": false
+},
+"d4na3p": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2027.12.5(일)",
+"code": "d4na3p",
+"days": "일",
+"enroll": "",
+"enrollLabel": "",
+"group": "고1",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "통합과학 내신반",
+"ongoing": true,
+"open": "12.27(일)",
+"sf": [
+"통합과학내신반",
+"고등과학",
+"과학",
+"김민경",
+"김민경선생님",
+"김민경t",
+"범어점",
+"고1"
+],
+"start": 600,
+"student": "10:00–12:30",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고1",
+"teacher": "김민경",
+"texts": [
+"통합과학 내신반"
+],
+"winter": false
+},
+"ebzyrj": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2027.7.8(목)",
+"code": "ebzyrj",
+"days": "목",
+"enroll": "",
+"enrollLabel": "",
+"group": "고3",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "행성우주과학 내신반",
+"ongoing": false,
+"open": "12.31(목)",
+"sf": [
+"행성우주과학내신반",
+"고등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"범어점",
+"고3"
+],
+"start": 1140,
+"student": "19:00–22:00",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고3",
+"teacher": "송지헌",
+"texts": [
+"행성우주과학 내신반"
+],
+"winter": false
+},
+"efn75a": {
+"book": "",
+"branch": "범어점",
+"close": "1.29(금)",
+"code": "efn75a",
+"days": "월~금",
+"enroll": "",
+"enrollLabel": "",
+"group": "윈터스쿨",
+"inJan": false,
+"inWin": true,
+"levels": [
+"초등",
+"중등",
+"고등"
+],
+"name": "윈터 오전반",
+"ongoing": false,
+"open": "1.4(월)",
+"sf": [
+"윈터오전반",
+"초등중등고등절대몰입",
+"절대몰입",
+"범어점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3,고1,고2,고3"
+],
+"start": 540,
+"student": "09:00–13:00",
+"subject": "절대몰입",
+"tags": [
+"초등중등고등절대몰입"
+],
+"target": "초등·중등·고등",
+"teacher": "",
+"texts": [
+"윈터 오전반"
+],
+"winter": true
+},
+"ep9db8": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2.23(화)",
+"code": "ep9db8",
+"days": "화",
+"enroll": "",
+"enrollLabel": "",
+"group": "중·고등",
+"inJan": false,
+"inWin": true,
+"levels": [
+"중등",
+"고등"
+],
+"name": "화학 개념반",
+"ongoing": false,
+"open": "1.5(화)",
+"sf": [
+"화학개념반",
+"중등고등과학",
+"과학",
+"김민경",
+"김민경선생님",
+"김민경t",
+"범어점",
+"중1,중2,중3,고1,고2,고3"
+],
+"start": 990,
+"student": "16:30–19:00",
+"subject": "과학",
+"tags": [
+"중등고등과학"
+],
+"target": "중등·고등",
+"teacher": "김민경",
+"texts": [
+"화학 개념반"
+],
+"winter": false
+},
+"fwtv53": {
+"book": "개별교재+자체교재",
+"branch": "범어점",
+"close": "",
+"code": "fwtv53",
+"days": "목",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등",
+"중등"
+],
+"name": "초등수학 개별 관리",
+"ongoing": false,
+"open": "1.7(목)",
+"sf": [
+"초등수학개별관리",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"범어점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 840,
+"student": "14:00–16:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"초등수학 개별 관리"
+],
+"winter": false
+},
+"gecw9a": {
+"book": "완자+자체교재",
+"branch": "경동점",
+"close": "2027.7.6(화)",
+"code": "gecw9a",
+"days": "화",
+"enroll": "",
+"enrollLabel": "",
+"group": "중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"중등"
+],
+"name": "고등화학 (중등 대상)",
+"ongoing": false,
+"open": "1.5(화)",
+"sf": [
+"고등화학(중등대상)",
+"중등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"경동점",
+"중1,중2,중3"
+],
+"start": 1110,
+"student": "18:30–21:00",
+"subject": "과학",
+"tags": [
+"중등과학"
+],
+"target": "중등",
+"teacher": "송지헌",
+"texts": [
+"고등화학 (중등 대상)"
+],
+"winter": false
+},
+"hku83k": {
+"book": "개별교재+자체교재",
+"branch": "범어점",
+"close": "",
+"code": "hku83k",
+"days": "수",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등",
+"중등"
+],
+"name": "중등수학 개별 관리",
+"ongoing": false,
+"open": "1.6(수)",
+"sf": [
+"중등수학개별관리",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"범어점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 1080,
+"student": "18:00–20:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"중등수학 개별 관리"
+],
+"winter": false
+},
+"j73fax": {
+"book": "자체교재",
+"branch": "범어점",
+"close": "2027.7.5(월)",
+"code": "j73fax",
+"days": "월",
+"enroll": "",
+"enrollLabel": "",
+"group": "중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"중등"
+],
+"name": "중등과학 개념반",
+"ongoing": false,
+"open": "1.4(월)",
+"sf": [
+"중등과학개념반",
+"중등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"범어점",
+"중1,중2,중3"
+],
+"start": 1110,
+"student": "18:30–21:00",
+"subject": "과학",
+"tags": [
+"중등과학"
+],
+"target": "중등",
+"teacher": "송지헌",
+"texts": [
+"중등과학 개념반"
+],
+"winter": false
+},
+"jf4793": {
+"book": "개별교재+자체교재",
+"branch": "범어점",
+"close": "",
+"code": "jf4793",
+"days": "월",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등",
+"중등"
+],
+"name": "중등수학 개별 관리",
+"ongoing": false,
+"open": "1.4(월)",
+"sf": [
+"중등수학개별관리",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"범어점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 1080,
+"student": "18:00–20:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"중등수학 개별 관리"
+],
+"winter": false
+},
+"kasc24": {
+"book": "자체교재",
+"branch": "범어점",
+"close": "2027.7.8(목)",
+"code": "kasc24",
+"days": "목",
+"enroll": "",
+"enrollLabel": "",
+"group": "초등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등"
+],
+"name": "중등과학 개념반",
+"ongoing": false,
+"open": "1.7(목)",
+"sf": [
+"중등과학개념반",
+"초등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"범어점",
+"초5,초6"
+],
+"start": 870,
+"student": "14:30–17:00",
+"subject": "과학",
+"tags": [
+"초등과학"
+],
+"target": "초5·초6",
+"teacher": "송지헌",
+"texts": [
+"중등과학 개념반"
+],
+"winter": false
+},
+"kvthbh": {
+"book": "개별교재",
+"branch": "경동점",
+"close": "2027.7.7(수)",
+"code": "kvthbh",
+"days": "수",
+"enroll": "",
+"enrollLabel": "",
+"group": "중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"중등"
+],
+"name": "물리 화학 문제풀이반",
+"ongoing": false,
+"open": "1.6(수)",
+"sf": [
+"물리화학문제풀이반",
+"중등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"경동점",
+"중2,중3"
+],
+"start": 1050,
+"student": "17:30–20:00",
+"subject": "과학",
+"tags": [
+"중등과학"
+],
+"target": "중2·중3",
+"teacher": "송지헌",
+"texts": [
+"물리 화학 문제풀이반"
+],
+"winter": false
+},
+"kwgs7w": {
+"book": "개별교재+자체교재",
+"branch": "경동점",
+"close": "",
+"code": "kwgs7w",
+"days": "금",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등",
+"중등"
+],
+"name": "초등수학 개별 관리",
+"ongoing": false,
+"open": "1.8(금)",
+"sf": [
+"초등수학개별관리",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"경동점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 960,
+"student": "16:00–18:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"초등수학 개별 관리"
+],
+"winter": false
+},
+"ky7tmb": {
+"book": "완자기출픽+자체교재",
+"branch": "범어점",
+"close": "2027.12.12(일)",
+"code": "ky7tmb",
+"days": "일",
+"enroll": "",
+"enrollLabel": "",
+"group": "고1",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "통합과학 내신반",
+"ongoing": false,
+"open": "1.3(일)",
+"sf": [
+"통합과학내신반",
+"고등과학",
+"과학",
+"오영웅",
+"오영웅선생님",
+"오영웅t",
+"범어점",
+"고1"
+],
+"start": 960,
+"student": "16:00–18:30",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고1",
+"teacher": "오영웅",
+"texts": [
+"통합과학 내신반"
+],
+"winter": false
+},
+"m28276": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2027.11.12(금)",
+"code": "m28276",
+"days": "금",
+"enroll": "",
+"enrollLabel": "",
+"group": "고3",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "수능 통합과학 개념반",
+"ongoing": false,
+"open": "1.8(금)",
+"sf": [
+"수능통합과학개념반",
+"고등과학",
+"과학",
+"김민경",
+"김민경선생님",
+"김민경t",
+"범어점",
+"고3"
+],
+"start": 1140,
+"student": "19:00–22:00",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고3",
+"teacher": "김민경",
+"texts": [
+"수능 통합과학 개념반"
+],
+"winter": false
+},
+"m67u8z": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2027.7.8(목)",
+"code": "m67u8z",
+"days": "목",
+"enroll": "",
+"enrollLabel": "",
+"group": "고2",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "지구과학 내신반",
+"ongoing": false,
+"open": "12.31(목)",
+"sf": [
+"지구과학내신반",
+"고등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"범어점",
+"고2"
+],
+"start": 1020,
+"student": "17:00–19:30",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고2",
+"teacher": "송지헌",
+"texts": [
+"지구과학 내신반"
+],
+"winter": false
+},
+"meekvc": {
+"book": "개별 교재",
+"branch": "범어점",
+"close": "2.18(목)",
+"code": "meekvc",
+"days": "목",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": false,
+"inWin": true,
+"levels": [
+"초등",
+"중등"
+],
+"name": "방학특강 개별진도",
+"ongoing": false,
+"open": "12.31(목)",
+"sf": [
+"방학특강개별진도",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"범어점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 720,
+"student": "12:00–14:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"방학특강 개별진도"
+],
+"winter": false
+},
+"mekbqs": {
+"book": "",
+"branch": "범어점",
+"close": "2027.7.10(토)",
+"code": "mekbqs",
+"days": "토·일",
+"enroll": "",
+"enrollLabel": "",
+"group": "고2",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "미적분1 내신반",
+"ongoing": false,
+"open": "1.2(토)",
+"sf": [
+"미적분1내신반",
+"고등수학",
+"수학",
+"이지훈",
+"이지훈선생님",
+"이지훈t",
+"범어점",
+"고2"
+],
+"start": 840,
+"student": "14:00–17:00",
+"subject": "수학",
+"tags": [
+"고등수학"
+],
+"target": "고2",
+"teacher": "이지훈",
+"texts": [
+"미적분1 내신반"
+],
+"winter": false
+},
+"ngec2d": {
+"book": "자체교재",
+"branch": "범어점",
+"close": "2027.7.10(토)",
+"code": "ngec2d",
+"days": "토",
+"enroll": "",
+"enrollLabel": "",
+"group": "고1",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "통합과학 내신반",
+"ongoing": true,
+"open": "12.26(토)",
+"sf": [
+"통합과학내신반",
+"고등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"범어점",
+"고1"
+],
+"start": 600,
+"student": "10:00–12:30",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고1",
+"teacher": "송지헌",
+"texts": [
+"통합과학 내신반"
+],
+"winter": false
+},
+"p5yuyr": {
+"book": "수능완자+자체교재",
+"branch": "범어점",
+"close": "2027.11.13(토)",
+"code": "p5yuyr",
+"days": "토",
+"enroll": "",
+"enrollLabel": "",
+"group": "고3",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "수능 통합과학 개념반",
+"ongoing": false,
+"open": "1.2(토)",
+"sf": [
+"수능통합과학개념반",
+"고등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"범어점",
+"고3"
+],
+"start": 870,
+"student": "14:30–17:30",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고3",
+"teacher": "송지헌",
+"texts": [
+"수능 통합과학 개념반"
+],
+"winter": false
+},
+"pbs2aj": {
+"book": "개별교재+자체교재",
+"branch": "경동점",
+"close": "",
+"code": "pbs2aj",
+"days": "화",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등",
+"중등"
+],
+"name": "초등수학 개별 관리",
+"ongoing": false,
+"open": "1.5(화)",
+"sf": [
+"초등수학개별관리",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"경동점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 960,
+"student": "16:00–18:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"초등수학 개별 관리"
+],
+"winter": false
+},
+"pehk6q": {
+"book": "개별교재+자체교재",
+"branch": "범어점",
+"close": "",
+"code": "pehk6q",
+"days": "수",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등",
+"중등"
+],
+"name": "초등수학 개별 관리",
+"ongoing": false,
+"open": "1.6(수)",
+"sf": [
+"초등수학개별관리",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"범어점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 960,
+"student": "16:00–18:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"초등수학 개별 관리"
+],
+"winter": false
+},
+"phsqv9": {
+"book": "자체교재",
+"branch": "경동점",
+"close": "2027.7.7(수)",
+"code": "phsqv9",
+"days": "수",
+"enroll": "",
+"enrollLabel": "",
+"group": "초등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등"
+],
+"name": "중등과학 개념반",
+"ongoing": false,
+"open": "1.6(수)",
+"sf": [
+"중등과학개념반",
+"초등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"경동점",
+"초5,초6"
+],
+"start": 810,
+"student": "13:30–16:00",
+"subject": "과학",
+"tags": [
+"초등과학"
+],
+"target": "초5·초6",
+"teacher": "송지헌",
+"texts": [
+"중등과학 개념반"
+],
+"winter": false
+},
+"ptj2qy": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2.26(금)",
+"code": "ptj2qy",
+"days": "화·금",
+"enroll": "",
+"enrollLabel": "",
+"group": "고3",
+"inJan": false,
+"inWin": true,
+"levels": [
+"고등"
+],
+"name": "수능 통합과학 개념완성반",
+"ongoing": false,
+"open": "1.5(화)",
+"sf": [
+"수능통합과학개념완성반",
+"고등과학",
+"과학",
+"김민경",
+"김민경선생님",
+"김민경t",
+"범어점",
+"고3"
+],
+"start": 780,
+"student": "13:00–16:00",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고3",
+"teacher": "김민경",
+"texts": [
+"수능 통합과학 개념완성반"
+],
+"winter": false
+},
+"ptm7bs": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2.24(수)",
+"code": "ptm7bs",
+"days": "수",
+"enroll": "",
+"enrollLabel": "",
+"group": "중·고등",
+"inJan": false,
+"inWin": true,
+"levels": [
+"중등",
+"고등"
+],
+"name": "화학 개념반",
+"ongoing": false,
+"open": "1.6(수)",
+"sf": [
+"화학개념반",
+"중등고등과학",
+"과학",
+"김민경",
+"김민경선생님",
+"김민경t",
+"범어점",
+"중1,중2,중3,고1,고2,고3"
+],
+"start": 600,
+"student": "10:00–13:00",
+"subject": "과학",
+"tags": [
+"중등고등과학"
+],
+"target": "중등·고등",
+"teacher": "김민경",
+"texts": [
+"화학 개념반"
+],
+"winter": false
+},
+"pzfgsc": {
+"book": "자체교재",
+"branch": "경동점",
+"close": "2027.7.7(수)",
+"code": "pzfgsc",
+"days": "수",
+"enroll": "soon",
+"enrollLabel": "마감임박",
+"group": "중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"중등"
+],
+"name": "중등과학 개념반",
+"ongoing": false,
+"open": "1.6(수)",
+"sf": [
+"중등과학개념반",
+"중등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"경동점",
+"중1,중2,중3"
+],
+"start": 930,
+"student": "15:30–18:00",
+"subject": "과학",
+"tags": [
+"중등과학"
+],
+"target": "중등",
+"teacher": "송지헌",
+"texts": [
+"중등과학 개념반"
+],
+"winter": false
+},
+"qvupjk": {
+"book": "개별교재+자체교재",
+"branch": "범어점",
+"close": "",
+"code": "qvupjk",
+"days": "목",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등",
+"중등"
+],
+"name": "중등수학 개별 관리",
+"ongoing": false,
+"open": "1.7(목)",
+"sf": [
+"중등수학개별관리",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"범어점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 960,
+"student": "16:00–18:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"중등수학 개별 관리"
+],
+"winter": false
+},
+"sq9ka9": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2027.7.4(일)",
+"code": "sq9ka9",
+"days": "일",
+"enroll": "",
+"enrollLabel": "",
+"group": "고2",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "화학 내신반",
+"ongoing": false,
+"open": "1.3(일)",
+"sf": [
+"화학내신반",
+"고등과학",
+"과학",
+"오영웅",
+"오영웅선생님",
+"오영웅t",
+"범어점",
+"고2"
+],
+"start": 1140,
+"student": "19:00–22:00",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고2",
+"teacher": "오영웅",
+"texts": [
+"화학 내신반"
+],
+"winter": false
+},
+"t362gm": {
+"book": "개별 교재",
+"branch": "경동점",
+"close": "2.19(금)",
+"code": "t362gm",
+"days": "금",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": false,
+"inWin": true,
+"levels": [
+"초등",
+"중등"
+],
+"name": "방학특강 개별진도",
+"ongoing": false,
+"open": "1.8(금)",
+"sf": [
+"방학특강개별진도",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"경동점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 720,
+"student": "12:00–14:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"방학특강 개별진도"
+],
+"winter": false
+},
+"t8jab8": {
+"book": "자체교재",
+"branch": "범어점",
+"close": "2027.7.9(금)",
+"code": "t8jab8",
+"days": "금",
+"enroll": "",
+"enrollLabel": "",
+"group": "중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"중등"
+],
+"name": "중등과학 개념반",
+"ongoing": false,
+"open": "1.8(금)",
+"sf": [
+"중등과학개념반",
+"중등과학",
+"과학",
+"김민경",
+"김민경선생님",
+"김민경t",
+"범어점",
+"중1,중2,중3"
+],
+"start": 930,
+"student": "15:30–18:00",
+"subject": "과학",
+"tags": [
+"중등과학"
+],
+"target": "중등",
+"teacher": "김민경",
+"texts": [
+"중등과학 개념반"
+],
+"winter": false
+},
+"te8q5j": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2027.12.5(일)",
+"code": "te8q5j",
+"days": "일",
+"enroll": "",
+"enrollLabel": "",
+"group": "고1",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "통합과학2 내신반",
+"ongoing": true,
+"open": "12.27(일)",
+"sf": [
+"통합과학2내신반",
+"고등과학",
+"과학",
+"김민경",
+"김민경선생님",
+"김민경t",
+"범어점",
+"고1"
+],
+"start": 1140,
+"student": "19:00–21:30",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고1",
+"teacher": "김민경",
+"texts": [
+"통합과학2 내신반"
+],
+"winter": false
+},
+"trvh8q": {
+"book": "개별교재+자체교재",
+"branch": "경동점",
+"close": "",
+"code": "trvh8q",
+"days": "금",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등",
+"중등"
+],
+"name": "초등수학 개별 관리",
+"ongoing": false,
+"open": "1.8(금)",
+"sf": [
+"초등수학개별관리",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"경동점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 840,
+"student": "14:00–16:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"초등수학 개별 관리"
+],
+"winter": false
+},
+"txrf67": {
+"book": "개별교재+자체교재",
+"branch": "범어점",
+"close": "",
+"code": "txrf67",
+"days": "토",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등",
+"중등"
+],
+"name": "초등수학 개별 관리",
+"ongoing": false,
+"open": "1.9(토)",
+"sf": [
+"초등수학개별관리",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"범어점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 840,
+"student": "14:00–16:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"초등수학 개별 관리"
+],
+"winter": false
+},
+"ua2phq": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2027.7.10(토)",
+"code": "ua2phq",
+"days": "토",
+"enroll": "",
+"enrollLabel": "",
+"group": "고3",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "전자기와 양자 내신반",
+"ongoing": true,
+"open": "12.26(토)",
+"sf": [
+"전자기와양자내신반",
+"고등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"범어점",
+"고3"
+],
+"start": 1020,
+"student": "17:00–20:00",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고3",
+"teacher": "송지헌",
+"texts": [
+"전자기와 양자 내신반"
+],
+"winter": false
+},
+"ufnv6h": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2027.7.10(토)",
+"code": "ufnv6h",
+"days": "토",
+"enroll": "",
+"enrollLabel": "",
+"group": "중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"중등"
+],
+"name": "고등물리 (중등 대상)",
+"ongoing": true,
+"open": "12.26(토)",
+"sf": [
+"고등물리(중등대상)",
+"중등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"범어점",
+"중1,중2,중3"
+],
+"start": 1170,
+"student": "19:30–22:00",
+"subject": "과학",
+"tags": [
+"중등과학"
+],
+"target": "중등",
+"teacher": "송지헌",
+"texts": [
+"고등물리 (중등 대상)"
+],
+"winter": false
+},
+"uh7c5v": {
+"book": "자체교재",
+"branch": "범어점",
+"close": "2027.7.5(월)",
+"code": "uh7c5v",
+"days": "월",
+"enroll": "",
+"enrollLabel": "",
+"group": "초등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등"
+],
+"name": "중등과학 개념반",
+"ongoing": false,
+"open": "1.4(월)",
+"sf": [
+"중등과학개념반",
+"초등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"범어점",
+"초5,초6"
+],
+"start": 870,
+"student": "14:30–17:00",
+"subject": "과학",
+"tags": [
+"초등과학"
+],
+"target": "초5·초6",
+"teacher": "송지헌",
+"texts": [
+"중등과학 개념반"
+],
+"winter": false
+},
+"uq3xb5": {
+"book": "자체교재",
+"branch": "범어점",
+"close": "2027.12.12(일)",
+"code": "uq3xb5",
+"days": "일",
+"enroll": "",
+"enrollLabel": "",
+"group": "고1",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "통합과학 내신반",
+"ongoing": true,
+"open": "12.27(일)",
+"sf": [
+"통합과학내신반",
+"고등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"범어점",
+"고1"
+],
+"start": 600,
+"student": "10:00–12:30",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고1",
+"teacher": "송지헌",
+"texts": [
+"통합과학 내신반"
+],
+"winter": false
+},
+"uy7w5q": {
+"book": "자체교재",
+"branch": "범어점",
+"close": "2.22(월)",
+"code": "uy7w5q",
+"days": "월",
+"enroll": "",
+"enrollLabel": "",
+"group": "중·고등",
+"inJan": false,
+"inWin": true,
+"levels": [
+"중등",
+"고등"
+],
+"name": "생명과학 신경, 유전 6주 특강",
+"ongoing": false,
+"open": "1.4(월)",
+"sf": [
+"생명과학신경,유전6주특강",
+"중등고등과학",
+"과학",
+"김민경",
+"김민경선생님",
+"김민경t",
+"범어점",
+"중1,중2,중3,고1"
+],
+"start": 840,
+"student": "14:00–16:30",
+"subject": "과학",
+"tags": [
+"중등고등과학"
+],
+"target": "중등·고1",
+"teacher": "김민경",
+"texts": [
+"생명과학 신경, 유전 6주 특강"
+],
+"winter": false
+},
+"v4eht4": {
+"book": "개별 교재",
+"branch": "경동점",
+"close": "2.16(화)",
+"code": "v4eht4",
+"days": "화",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": false,
+"inWin": true,
+"levels": [
+"초등",
+"중등"
+],
+"name": "방학특강 개별진도",
+"ongoing": true,
+"open": "12.29(화)",
+"sf": [
+"방학특강개별진도",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"경동점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 720,
+"student": "12:00–14:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"방학특강 개별진도"
+],
+"winter": false
+},
+"v752t6": {
+"book": "자체교재",
+"branch": "경동점",
+"close": "2027.7.7(수)",
+"code": "v752t6",
+"days": "수",
+"enroll": "soon",
+"enrollLabel": "마감임박",
+"group": "중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"중등"
+],
+"name": "중등과학 개념반",
+"ongoing": true,
+"open": "12.30(수)",
+"sf": [
+"중등과학개념반",
+"중등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"경동점",
+"중1,중2,중3"
+],
+"start": 1170,
+"student": "19:30–22:00",
+"subject": "과학",
+"tags": [
+"중등과학"
+],
+"target": "중등",
+"teacher": "송지헌",
+"texts": [
+"중등과학 개념반"
+],
+"winter": false
+},
+"vn2ga8": {
+"book": "개별교재+자체교재",
+"branch": "범어점",
+"close": "",
+"code": "vn2ga8",
+"days": "토",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등",
+"중등"
+],
+"name": "초등수학 개별 관리",
+"ongoing": false,
+"open": "1.9(토)",
+"sf": [
+"초등수학개별관리",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"범어점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 600,
+"student": "10:00–12:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"초등수학 개별 관리"
+],
+"winter": false
+},
+"xtvdur": {
+"book": "자체교재",
+"branch": "범어점",
+"close": "2027.7.5(월)",
+"code": "xtvdur",
+"days": "월",
+"enroll": "",
+"enrollLabel": "",
+"group": "고1",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "통합과학 내신반",
+"ongoing": false,
+"open": "1.4(월)",
+"sf": [
+"통합과학내신반",
+"고등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"범어점",
+"고1"
+],
+"start": 990,
+"student": "16:30–19:00",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고1",
+"teacher": "송지헌",
+"texts": [
+"통합과학 내신반"
+],
+"winter": false
+},
+"ye8e6t": {
+"book": "자체교재",
+"branch": "경동점",
+"close": "2027.7.9(금)",
+"code": "ye8e6t",
+"days": "금",
+"enroll": "",
+"enrollLabel": "",
+"group": "초등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등"
+],
+"name": "중등과학 개념반",
+"ongoing": false,
+"open": "1.8(금)",
+"sf": [
+"중등과학개념반",
+"초등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"경동점",
+"초5,초6"
+],
+"start": 870,
+"student": "14:30–17:00",
+"subject": "과학",
+"tags": [
+"초등과학"
+],
+"target": "초5·초6",
+"teacher": "송지헌",
+"texts": [
+"중등과학 개념반"
+],
+"winter": false
+},
+"yg79ux": {
+"book": "개별 교재",
+"branch": "범어점",
+"close": "2.15(월)",
+"code": "yg79ux",
+"days": "월",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": false,
+"inWin": true,
+"levels": [
+"초등",
+"중등"
+],
+"name": "방학특강 개별진도",
+"ongoing": true,
+"open": "12.28(월)",
+"sf": [
+"방학특강개별진도",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"범어점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 720,
+"student": "12:00–14:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"방학특강 개별진도"
+],
+"winter": false
+},
+"yq2r5a": {
+"book": "자체교재",
+"branch": "범어점",
+"close": "2027.7.5(월)",
+"code": "yq2r5a",
+"days": "월",
+"enroll": "",
+"enrollLabel": "",
+"group": "중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"중등"
+],
+"name": "중등과학 개념반",
+"ongoing": false,
+"open": "1.4(월)",
+"sf": [
+"중등과학개념반",
+"중등과학",
+"과학",
+"김민경",
+"김민경선생님",
+"김민경t",
+"범어점",
+"중1,중2,중3"
+],
+"start": 990,
+"student": "16:30–19:00",
+"subject": "과학",
+"tags": [
+"중등과학"
+],
+"target": "중등",
+"teacher": "김민경",
+"texts": [
+"중등과학 개념반"
+],
+"winter": false
+},
+"yqzrfc": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2.23(화)",
+"code": "yqzrfc",
+"days": "화",
+"enroll": "",
+"enrollLabel": "",
+"group": "중·고등",
+"inJan": false,
+"inWin": true,
+"levels": [
+"중등",
+"고등"
+],
+"name": "화학 문풀반",
+"ongoing": false,
+"open": "1.5(화)",
+"sf": [
+"화학문풀반",
+"중등고등과학",
+"과학",
+"김민경",
+"김민경선생님",
+"김민경t",
+"범어점",
+"중1,중2,중3,고1,고2,고3"
+],
+"start": 1140,
+"student": "19:00–21:30",
+"subject": "과학",
+"tags": [
+"중등고등과학"
+],
+"target": "중등·고등",
+"teacher": "김민경",
+"texts": [
+"화학 문풀반"
+],
+"winter": false
+},
+"zf3yvc": {
+"book": "개별교재+자체교재",
+"branch": "범어점",
+"close": "",
+"code": "zf3yvc",
+"days": "목",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등",
+"중등"
+],
+"name": "중등수학 개별 관리",
+"ongoing": false,
+"open": "1.7(목)",
+"sf": [
+"중등수학개별관리",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"범어점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 1080,
+"student": "18:00–20:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"중등수학 개별 관리"
+],
+"winter": false
+},
+"zj268s": {
+"book": "자체교재",
+"branch": "경동점",
+"close": "2027.7.9(금)",
+"code": "zj268s",
+"days": "금",
+"enroll": "",
+"enrollLabel": "",
+"group": "중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"중등"
+],
+"name": "중등과학 개념반",
+"ongoing": false,
+"open": "1.8(금)",
+"sf": [
+"중등과학개념반",
+"중등과학",
+"과학",
+"송지헌",
+"송지헌선생님",
+"송지헌t",
+"경동점",
+"중1,중2,중3"
+],
+"start": 990,
+"student": "16:30–19:00",
+"subject": "과학",
+"tags": [
+"중등과학"
+],
+"target": "중등",
+"teacher": "송지헌",
+"texts": [
+"중등과학 개념반"
+],
+"winter": false
+},
+"zp5txz": {
+"book": "개별교재+자체교재",
+"branch": "범어점",
+"close": "",
+"code": "zp5txz",
+"days": "토",
+"enroll": "",
+"enrollLabel": "",
+"group": "초·중등",
+"inJan": true,
+"inWin": false,
+"levels": [
+"초등",
+"중등"
+],
+"name": "초등수학 개별 관리",
+"ongoing": false,
+"open": "1.9(토)",
+"sf": [
+"초등수학개별관리",
+"초등중등수학",
+"수학",
+"지혜",
+"지혜선생님",
+"지혜t",
+"범어점",
+"초1,초2,초3,초4,초5,초6,중1,중2,중3"
+],
+"start": 720,
+"student": "12:00–14:00",
+"subject": "수학",
+"tags": [
+"초등중등수학"
+],
+"target": "초등·중등",
+"teacher": "지혜",
+"texts": [
+"초등수학 개별 관리"
+],
+"winter": false
+},
+"zz283c": {
+"book": "완자+자체교재",
+"branch": "범어점",
+"close": "2027.7.5(월)",
+"code": "zz283c",
+"days": "월",
+"enroll": "",
+"enrollLabel": "",
+"group": "고3",
+"inJan": true,
+"inWin": false,
+"levels": [
+"고등"
+],
+"name": "화학반응의세계 내신반",
+"ongoing": true,
+"open": "12.28(월)",
+"sf": [
+"화학반응의세계내신반",
+"고등과학",
+"과학",
+"김민경",
+"김민경선생님",
+"김민경t",
+"범어점",
+"고3"
+],
+"start": 1140,
+"student": "19:00–22:00",
+"subject": "과학",
+"tags": [
+"고등과학"
+],
+"target": "고3",
+"teacher": "김민경",
+"texts": [
+"화학반응의세계 내신반"
+],
+"winter": false
+}
+},
+"n": 0,
+"restored": 0,
+"writes": []
+}
